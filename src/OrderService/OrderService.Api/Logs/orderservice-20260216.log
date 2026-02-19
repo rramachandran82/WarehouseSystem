@@ -1,0 +1,153 @@
+[2026-02-16 14:14:50.460 +05:30] [WRN] [RRLAPTOP] [1] There are multiple relationships between 'OrderItem' and 'Order' without configured foreign key properties. This will cause Entity Framework to create shadow properties on 'OrderItem' with names dependent on the discovery order. Consider configuring the foreign key properties using the [ForeignKey] attribute or in 'OnModelCreating'.
+[2026-02-16 15:32:31.533 +05:30] [INF] [RRLAPTOP] [14] HTTP POST /auth/token responded 200 in 3026.6519 ms
+[2026-02-16 15:35:18.827 +05:30] [INF] [RRLAPTOP] [15] HTTP GET /orders responded 401 in 58.1130 ms
+[2026-02-16 15:36:45.397 +05:30] [INF] [RRLAPTOP] [3] HTTP POST /auth/token responded 200 in 17.0540 ms
+[2026-02-16 15:55:30.255 +05:30] [INF] [RRLAPTOP] [21] HTTP GET /orders responded 401 in 28.5123 ms
+[2026-02-16 16:00:20.508 +05:30] [INF] [RRLAPTOP] [8] HTTP POST /auth/token responded 200 in 253.3499 ms
+[2026-02-16 16:01:44.381 +05:30] [INF] [RRLAPTOP] [3] HTTP GET /orders responded 401 in 42.1880 ms
+[2026-02-16 16:05:37.660 +05:30] [INF] [RRLAPTOP] [13] HTTP POST /auth/token responded 200 in 285.0045 ms
+[2026-02-16 16:06:38.872 +05:30] [INF] [RRLAPTOP] [15] HTTP GET /orders responded 401 in 66.9749 ms
+[2026-02-16 16:10:32.841 +05:30] [ERR] [RRLAPTOP] [22] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: An error was generated for warning 'Microsoft.EntityFrameworkCore.Query.InvalidIncludePathError': Unable to find navigation '_items' specified in string based include path '_items'. This exception can be suppressed or logged by passing event ID 'CoreEventId.InvalidIncludePathError' to the 'ConfigureWarnings' method in 'DbContext.OnConfiguring' or 'AddDbContext'.
+   at Microsoft.EntityFrameworkCore.Diagnostics.EventDefinition`2.Log[TLoggerCategory](IDiagnosticsLogger`1 logger, TParam1 arg1, TParam2 arg2)
+   at Microsoft.EntityFrameworkCore.Diagnostics.CoreLoggerExtensions.InvalidIncludePathError(IDiagnosticsLogger`1 diagnostics, String navigationChain, String navigationName)
+   at Microsoft.EntityFrameworkCore.Query.Internal.NavigationExpandingExpressionVisitor.ProcessInclude(NavigationExpansionExpression source, Expression expression, Boolean thenInclude, Boolean setLoaded)
+   at Microsoft.EntityFrameworkCore.Query.Internal.NavigationExpandingExpressionVisitor.VisitMethodCall(MethodCallExpression methodCallExpression)
+   at Microsoft.EntityFrameworkCore.Query.Internal.NavigationExpandingExpressionVisitor.VisitMethodCall(MethodCallExpression methodCallExpression)
+   at Microsoft.EntityFrameworkCore.Query.Internal.NavigationExpandingExpressionVisitor.VisitMethodCall(MethodCallExpression methodCallExpression)
+   at Microsoft.EntityFrameworkCore.Query.Internal.NavigationExpandingExpressionVisitor.VisitMethodCall(MethodCallExpression methodCallExpression)
+   at Microsoft.EntityFrameworkCore.Query.Internal.NavigationExpandingExpressionVisitor.Expand(Expression query)
+   at Microsoft.EntityFrameworkCore.Query.QueryTranslationPreprocessor.Process(Expression query)
+   at Microsoft.EntityFrameworkCore.InMemory.Query.Internal.InMemoryQueryTranslationPreprocessor.Process(Expression query)
+   at Microsoft.EntityFrameworkCore.Query.QueryCompilationContext.CreateQueryExecutor[TResult](Expression query)
+   at Microsoft.EntityFrameworkCore.Storage.Database.CompileQuery[TResult](Expression query, Boolean async)
+   at Microsoft.EntityFrameworkCore.Query.Internal.QueryCompiler.CompileQueryCore[TResult](IDatabase database, Expression query, IModel model, Boolean async)
+   at Microsoft.EntityFrameworkCore.Query.Internal.QueryCompiler.<>c__DisplayClass12_0`1.<ExecuteAsync>b__0()
+   at Microsoft.EntityFrameworkCore.Query.Internal.CompiledQueryCache.GetOrAddQuery[TResult](Object cacheKey, Func`1 compiler)
+   at Microsoft.EntityFrameworkCore.Query.Internal.QueryCompiler.ExecuteAsync[TResult](Expression query, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.EntityQueryProvider.ExecuteAsync[TResult](Expression expression, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ExecuteAsync[TSource,TResult](MethodInfo operatorMethodInfo, IQueryable`1 source, Expression expression, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ExecuteAsync[TSource,TResult](MethodInfo operatorMethodInfo, IQueryable`1 source, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.CountAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+   at OrderService.Application.Orders.Queries.SearchOrdersHandler.Handle(SearchOrdersQuery request, CancellationToken ct) in C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\OrderService\OrderService.Application\Orders\Queries\SearchOrders.cs:line 49
+   at OrderService.Application.Common.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\OrderService\OrderService.Application\Common\ValidationBehavior.cs:line 11
+   at Program.<>c.<<<Main>$>b__0_14>d.MoveNext() in C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\OrderService\OrderService.Api\Program.cs:line 280
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.ExecuteTaskResult[T](Task`1 task, HttpContext httpContext)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[2026-02-16 16:10:32.939 +05:30] [INF] [RRLAPTOP] [22] HTTP GET /orders responded 409 in 1844.8492 ms
+[2026-02-16 16:14:53.991 +05:30] [INF] [RRLAPTOP] [7] HTTP POST /auth/token responded 200 in 274.9990 ms
+[2026-02-16 16:15:24.944 +05:30] [INF] [RRLAPTOP] [13] HTTP GET /orders responded 200 in 448.8337 ms
+[2026-02-16 16:16:39.593 +05:30] [INF] [RRLAPTOP] [3] HTTP GET /orders/bcc924f1-5a62-47d8-9708-9d5a9f0fa524 responded 200 in 91.9225 ms
+[2026-02-16 16:17:27.511 +05:30] [INF] [RRLAPTOP] [5] HTTP PATCH /orders/bcc924f1-5a62-47d8-9708-9d5a9f0fa524/status responded 403 in 21.5916 ms
+[2026-02-16 16:24:32.784 +05:30] [ERR] [RRLAPTOP] [19] An unhandled exception has occurred while executing the request.
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 401 (Unauthorized).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at OrderService.Infrastructure.Inventory.InventoryHttpClient.GetProductAsync(Guid productId, CancellationToken ct) in C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\OrderService\OrderService.Infrastructure\Inventory\InventoryHttpClient.cs:line 12
+   at OrderService.Application.Orders.Commands.CreateOrderHandler.Handle(CreateOrderCommand request, CancellationToken ct) in C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\OrderService\OrderService.Application\Orders\Commands\CreateOrder.cs:line 38
+   at OrderService.Application.Common.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\OrderService\OrderService.Application\Common\ValidationBehavior.cs:line 19
+   at Program.<>c.<<<Main>$>b__0_12>d.MoveNext() in C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\OrderService\OrderService.Api\Program.cs:line 254
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.ExecuteTaskResult[T](Task`1 task, HttpContext httpContext)
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.<>c__DisplayClass102_2.<<HandleRequestBodyAndCompileRequestDelegateForJson>b__2>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[2026-02-16 16:24:32.865 +05:30] [ERR] [RRLAPTOP] [19] HTTP POST /orders responded 500 in 2061.7577 ms
+[2026-02-16 17:15:28.740 +05:30] [INF] [RRLAPTOP] [15] HTTP POST /auth/token responded 200 in 624.3545 ms
+[2026-02-16 17:16:28.286 +05:30] [INF] [RRLAPTOP] [8] HTTP GET /orders responded 200 in 912.5833 ms
+[2026-02-16 17:17:13.824 +05:30] [ERR] [RRLAPTOP] [9] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: ProductId 3fa85f64-5717-4562-b3fc-2c963f66afa6 does not exist.
+   at OrderService.Application.Orders.Commands.CreateOrderHandler.Handle(CreateOrderCommand request, CancellationToken ct) in C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\OrderService\OrderService.Application\Orders\Commands\CreateOrder.cs:line 40
+   at OrderService.Application.Common.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\OrderService\OrderService.Application\Common\ValidationBehavior.cs:line 19
+   at Program.<>c.<<<Main>$>b__0_12>d.MoveNext() in C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\OrderService\OrderService.Api\Program.cs:line 259
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.ExecuteTaskResult[T](Task`1 task, HttpContext httpContext)
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.<>c__DisplayClass102_2.<<HandleRequestBodyAndCompileRequestDelegateForJson>b__2>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[2026-02-16 17:17:13.944 +05:30] [INF] [RRLAPTOP] [9] HTTP POST /orders responded 409 in 3652.3684 ms
+[2026-02-16 17:31:29.563 +05:30] [INF] [RRLAPTOP] [9] HTTP POST /auth/token responded 200 in 249.3780 ms
+[2026-02-16 17:32:38.436 +05:30] [ERR] [RRLAPTOP] [9] An unhandled exception has occurred while executing the request.
+System.Collections.Generic.KeyNotFoundException: ProductId 3fa85f64-5717-4562-b3fc-2c963f66afa6 does not exist.
+   at OrderService.Application.Orders.Commands.CreateOrderHandler.Handle(CreateOrderCommand request, CancellationToken ct) in C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\OrderService\OrderService.Application\Orders\Commands\CreateOrder.cs:line 41
+   at OrderService.Application.Common.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\OrderService\OrderService.Application\Common\ValidationBehavior.cs:line 19
+   at Program.<>c.<<<Main>$>b__0_12>d.MoveNext() in C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\OrderService\OrderService.Api\Program.cs:line 278
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.ExecuteTaskResult[T](Task`1 task, HttpContext httpContext)
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.<>c__DisplayClass102_2.<<HandleRequestBodyAndCompileRequestDelegateForJson>b__2>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[2026-02-16 17:32:38.534 +05:30] [INF] [RRLAPTOP] [9] HTTP POST /orders responded 404 in 1687.7767 ms
+[2026-02-16 19:55:55.161 +05:30] [INF] [RRLAPTOP] [16] HTTP POST /auth/token responded 200 in 2068.6213 ms
+[2026-02-16 19:58:59.763 +05:30] [INF] [RRLAPTOP] [15] HTTP GET /orders responded 200 in 509.6455 ms
+[2026-02-16 19:59:24.193 +05:30] [INF] [RRLAPTOP] [3] HTTP GET /orders/04c3d884-f03c-4e55-a995-0012af02c032 responded 200 in 85.2319 ms
+[2026-02-16 20:00:46.944 +05:30] [INF] [RRLAPTOP] [22] HTTP PATCH /orders/04c3d884-f03c-4e55-a995-0012af02c032/status responded 403 in 26.4266 ms
+[2026-02-16 20:09:33.223 +05:30] [INF] [RRLAPTOP] [3] HTTP POST /auth/token responded 200 in 231.8923 ms
+[2026-02-16 20:10:19.511 +05:30] [INF] [RRLAPTOP] [18] HTTP GET /orders responded 200 in 509.3981 ms
+[2026-02-16 20:10:52.651 +05:30] [INF] [RRLAPTOP] [19] HTTP GET /orders/00f10c6c-5a7c-4110-ad9f-18f5518a498d responded 200 in 110.5685 ms
+[2026-02-16 20:11:46.429 +05:30] [INF] [RRLAPTOP] [15] HTTP PATCH /orders/00f10c6c-5a7c-4110-ad9f-18f5518a498d/status responded 403 in 62.0686 ms
+[2026-02-16 20:12:27.060 +05:30] [ERR] [RRLAPTOP] [24] An unhandled exception has occurred while executing the request.
+System.Collections.Generic.KeyNotFoundException: ProductId 3fa85f64-5717-4562-b3fc-2c963f66afa6 does not exist.
+   at OrderService.Application.Orders.Commands.CreateOrderHandler.Handle(CreateOrderCommand request, CancellationToken ct) in C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\OrderService\OrderService.Application\Orders\Commands\CreateOrder.cs:line 41
+   at OrderService.Application.Common.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\OrderService\OrderService.Application\Common\ValidationBehavior.cs:line 19
+   at Program.<>c.<<<Main>$>b__0_12>d.MoveNext() in C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\OrderService\OrderService.Api\Program.cs:line 344
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.ExecuteTaskResult[T](Task`1 task, HttpContext httpContext)
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.<>c__DisplayClass102_2.<<HandleRequestBodyAndCompileRequestDelegateForJson>b__2>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[2026-02-16 20:12:27.135 +05:30] [INF] [RRLAPTOP] [24] HTTP POST /orders responded 404 in 4753.5072 ms
+[2026-02-16 20:13:11.919 +05:30] [ERR] [RRLAPTOP] [31] An unhandled exception has occurred while executing the request.
+System.Collections.Generic.KeyNotFoundException: ProductId 9ae29b11-29c3-472a-be69-f5a343fc6620 does not exist.
+   at OrderService.Application.Orders.Commands.CreateOrderHandler.Handle(CreateOrderCommand request, CancellationToken ct) in C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\OrderService\OrderService.Application\Orders\Commands\CreateOrder.cs:line 41
+   at OrderService.Application.Common.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\OrderService\OrderService.Application\Common\ValidationBehavior.cs:line 19
+   at Program.<>c.<<<Main>$>b__0_12>d.MoveNext() in C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\OrderService\OrderService.Api\Program.cs:line 344
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.ExecuteTaskResult[T](Task`1 task, HttpContext httpContext)
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.<>c__DisplayClass102_2.<<HandleRequestBodyAndCompileRequestDelegateForJson>b__2>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[2026-02-16 20:13:11.922 +05:30] [INF] [RRLAPTOP] [31] HTTP POST /orders responded 404 in 314.0467 ms
+[2026-02-16 20:14:19.240 +05:30] [ERR] [RRLAPTOP] [26] An unhandled exception has occurred while executing the request.
+System.Collections.Generic.KeyNotFoundException: ProductId de4cbb6f-aa20-40e1-b2fb-59209a186cc8 does not exist.
+   at OrderService.Application.Orders.Commands.CreateOrderHandler.Handle(CreateOrderCommand request, CancellationToken ct) in C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\OrderService\OrderService.Application\Orders\Commands\CreateOrder.cs:line 41
+   at OrderService.Application.Common.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\OrderService\OrderService.Application\Common\ValidationBehavior.cs:line 19
+   at Program.<>c.<<<Main>$>b__0_12>d.MoveNext() in C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\OrderService\OrderService.Api\Program.cs:line 344
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.ExecuteTaskResult[T](Task`1 task, HttpContext httpContext)
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.<>c__DisplayClass102_2.<<HandleRequestBodyAndCompileRequestDelegateForJson>b__2>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[2026-02-16 20:14:19.242 +05:30] [INF] [RRLAPTOP] [26] HTTP POST /orders responded 404 in 265.7833 ms
+[2026-02-16 21:27:05.125 +05:30] [INF] [RRLAPTOP] [14] HTTP POST /auth/token responded 200 in 634.2936 ms
+[2026-02-16 21:27:56.338 +05:30] [INF] [RRLAPTOP] [16] HTTP GET /orders responded 401 in 54.2479 ms
+[2026-02-16 21:29:27.523 +05:30] [INF] [RRLAPTOP] [14] HTTP GET /orders responded 200 in 557.4933 ms
+[2026-02-16 21:30:04.953 +05:30] [INF] [RRLAPTOP] [15] HTTP GET /orders/7be61a4b-b724-4deb-b124-c7f7adc18dc2 responded 200 in 84.5590 ms
+[2026-02-16 21:30:47.335 +05:30] [INF] [RRLAPTOP] [22] HTTP PATCH /orders/de2bd0d2-5c5d-46eb-af56-10e3931989ef/status responded 403 in 20.6116 ms
+[2026-02-16 21:32:19.164 +05:30] [INF] [RRLAPTOP] [32] HTTP POST /orders responded 201 in 813.6969 ms
+[2026-02-16 21:32:45.999 +05:30] [INF] [RRLAPTOP] [30] HTTP GET /orders/7be61a4b-b724-4deb-b124-c7f7adc18dc2 responded 200 in 10.9637 ms
+[2026-02-16 21:33:32.184 +05:30] [INF] [RRLAPTOP] [32] HTTP GET /orders responded 200 in 38.0618 ms
+[2026-02-16 21:33:47.376 +05:30] [INF] [RRLAPTOP] [32] HTTP GET /orders responded 200 in 42.4712 ms
+[2026-02-16 21:35:21.917 +05:30] [INF] [RRLAPTOP] [35] HTTP GET /orders responded 200 in 58.5799 ms
+[2026-02-16 22:06:56.071 +05:30] [INF] [RRLAPTOP] [16] HTTP POST /auth/token responded 200 in 639.0221 ms
+[2026-02-16 22:07:34.597 +05:30] [INF] [RRLAPTOP] [19] HTTP GET /orders responded 200 in 474.6751 ms
+[2026-02-16 22:26:34.420 +05:30] [INF] [RRLAPTOP] [13] HTTP POST /auth/token responded 200 in 711.3064 ms
+[2026-02-16 22:27:28.633 +05:30] [INF] [RRLAPTOP] [18] HTTP GET /orders responded 200 in 474.8090 ms
+[2026-02-16 22:37:40.811 +05:30] [INF] [RRLAPTOP] [5] HTTP POST /auth/token responded 200 in 724.0488 ms
+[2026-02-16 22:38:30.088 +05:30] [INF] [RRLAPTOP] [18] HTTP GET /orders responded 200 in 396.9953 ms
+[2026-02-16 22:56:17.128 +05:30] [INF] [RRLAPTOP] [16] HTTP POST /auth/token responded 200 in 581.0643 ms
+[2026-02-16 22:56:58.077 +05:30] [INF] [RRLAPTOP] [15] HTTP GET /orders responded 200 in 371.8155 ms

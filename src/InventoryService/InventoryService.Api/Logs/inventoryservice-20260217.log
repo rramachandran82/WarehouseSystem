@@ -1,0 +1,92 @@
+[2026-02-17 10:06:26.100 +05:30] [INF] [RRLAPTOP] [1] Now listening on: http://localhost:5001
+[2026-02-17 10:06:26.212 +05:30] [INF] [RRLAPTOP] [1] Now listening on: https://localhost:5006
+[2026-02-17 10:06:26.321 +05:30] [INF] [RRLAPTOP] [1] Application started. Press Ctrl+C to shut down.
+[2026-02-17 10:06:26.322 +05:30] [INF] [RRLAPTOP] [1] Hosting environment: Development
+[2026-02-17 10:06:26.322 +05:30] [INF] [RRLAPTOP] [1] Content root path: C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\InventoryService\InventoryService.Api
+[2026-02-17 10:06:27.726 +05:30] [INF] [RRLAPTOP] [12] AUTH HEADER RECEIVED: Bearer eyJhbGciOiJIUzI1NiIsInR...
+[2026-02-17 10:06:30.198 +05:30] [INF] [RRLAPTOP] [12] HTTP GET /products responded 200 in 2470.4775 ms
+[2026-02-17 10:08:52.180 +05:30] [WRN] [RRLAPTOP] [12] NO AUTH HEADER RECEIVED
+[2026-02-17 10:08:52.237 +05:30] [INF] [RRLAPTOP] [12] HTTP GET /products responded 401 in 57.6790 ms
+[2026-02-17 10:09:22.644 +05:30] [INF] [RRLAPTOP] [13] AUTH HEADER RECEIVED: Bearer eyJhbGciOiJIUzI1NiIsInR...
+[2026-02-17 10:09:22.755 +05:30] [INF] [RRLAPTOP] [13] HTTP GET /products responded 200 in 111.9824 ms
+[2026-02-17 10:11:17.117 +05:30] [INF] [RRLAPTOP] [22] AUTH HEADER RECEIVED: Bearer eyJhbGciOiJIUzI1NiIsInR...
+[2026-02-17 10:11:17.165 +05:30] [INF] [RRLAPTOP] [22] HTTP GET /products/low-stock responded 200 in 48.0104 ms
+[2026-02-17 10:14:20.324 +05:30] [INF] [RRLAPTOP] [18] AUTH HEADER RECEIVED: Bearer eyJhbGciOiJIUzI1NiIsInR...
+[2026-02-17 10:14:20.930 +05:30] [ERR] [RRLAPTOP] [18] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: Quantity cannot fall below zero.
+   at InventoryService.Domain.Entities.Product.AdjustQuantity(Int32 AdjustedStockQuantityChange) in C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\InventoryService\InventoryService.Domain\Entities\Product.cs:line 51
+   at InventoryService.Application.Products.Commands.AdjustQuantityHandler.Handle(AdjustQuantityCommand request, CancellationToken ct) in C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\InventoryService\InventoryService.Application\Products\Commands\AdjustOnHand.cs:line 28
+   at InventoryService.Application.Common.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\InventoryService\InventoryService.Application\Common\ValidationBehavior.cs:line 19
+   at Program.<>c.<<<Main>$>b__0_23>d.MoveNext() in C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\InventoryService\InventoryService.Api\Program.cs:line 312
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.ExecuteTaskResult[T](Task`1 task, HttpContext httpContext)
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.<>c__DisplayClass102_2.<<HandleRequestBodyAndCompileRequestDelegateForJson>b__2>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Program.<>c__DisplayClass0_0.<<<Main>$>b__7>d.MoveNext() in C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\InventoryService\InventoryService.Api\Program.cs:line 185
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[2026-02-17 10:14:21.000 +05:30] [INF] [RRLAPTOP] [18] HTTP POST /products/b88a132c-33ef-4538-ba37-d4a588d7c57e/adjust-quantity responded 409 in 675.3612 ms
+[2026-02-17 10:14:47.145 +05:30] [INF] [RRLAPTOP] [16] AUTH HEADER RECEIVED: Bearer eyJhbGciOiJIUzI1NiIsInR...
+[2026-02-17 10:14:47.175 +05:30] [INF] [RRLAPTOP] [16] HTTP GET /products/low-stock responded 200 in 35.8074 ms
+[2026-02-17 10:15:27.787 +05:30] [INF] [RRLAPTOP] [9] AUTH HEADER RECEIVED: Bearer eyJhbGciOiJIUzI1NiIsInR...
+[2026-02-17 10:15:27.864 +05:30] [INF] [RRLAPTOP] [9] HTTP POST /products/b88a132c-33ef-4538-ba37-d4a588d7c57e/adjust-quantity responded 200 in 76.7478 ms
+[2026-02-17 10:16:01.136 +05:30] [INF] [RRLAPTOP] [13] AUTH HEADER RECEIVED: Bearer eyJhbGciOiJIUzI1NiIsInR...
+[2026-02-17 10:16:01.154 +05:30] [INF] [RRLAPTOP] [13] HTTP GET /products/low-stock responded 200 in 18.3437 ms
+[2026-02-17 10:18:20.198 +05:30] [INF] [RRLAPTOP] [22] AUTH HEADER RECEIVED: Bearer eyJhbGciOiJIUzI1NiIsInR...
+[2026-02-17 10:18:20.239 +05:30] [INF] [RRLAPTOP] [22] HTTP POST /products/b9eccc98-caf2-4bb6-a789-eee967012f94/adjust-quantity responded 200 in 41.2989 ms
+[2026-02-17 10:18:32.417 +05:30] [INF] [RRLAPTOP] [16] AUTH HEADER RECEIVED: Bearer eyJhbGciOiJIUzI1NiIsInR...
+[2026-02-17 10:18:32.422 +05:30] [INF] [RRLAPTOP] [16] HTTP GET /products/low-stock responded 200 in 5.2892 ms
+[2026-02-17 10:19:06.895 +05:30] [INF] [RRLAPTOP] [5] AUTH HEADER RECEIVED: Bearer eyJhbGciOiJIUzI1NiIsInR...
+[2026-02-17 10:19:06.898 +05:30] [INF] [RRLAPTOP] [5] HTTP POST /products/b9eccc98-caf2-4bb6-a789-eee967012f94/adjust-quantity responded 200 in 3.2319 ms
+[2026-02-17 10:19:25.729 +05:30] [INF] [RRLAPTOP] [3] AUTH HEADER RECEIVED: Bearer eyJhbGciOiJIUzI1NiIsInR...
+[2026-02-17 10:19:25.738 +05:30] [INF] [RRLAPTOP] [3] HTTP GET /products/low-stock responded 200 in 9.2690 ms
+[2026-02-17 10:19:49.988 +05:30] [INF] [RRLAPTOP] [18] AUTH HEADER RECEIVED: Bearer eyJhbGciOiJIUzI1NiIsInR...
+[2026-02-17 10:19:50.201 +05:30] [ERR] [RRLAPTOP] [18] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: Quantity cannot fall below zero.
+   at InventoryService.Domain.Entities.Product.AdjustQuantity(Int32 AdjustedStockQuantityChange) in C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\InventoryService\InventoryService.Domain\Entities\Product.cs:line 51
+   at InventoryService.Application.Products.Commands.AdjustQuantityHandler.Handle(AdjustQuantityCommand request, CancellationToken ct) in C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\InventoryService\InventoryService.Application\Products\Commands\AdjustOnHand.cs:line 28
+   at InventoryService.Application.Common.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\InventoryService\InventoryService.Application\Common\ValidationBehavior.cs:line 19
+   at Program.<>c.<<<Main>$>b__0_23>d.MoveNext() in C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\InventoryService\InventoryService.Api\Program.cs:line 312
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.ExecuteTaskResult[T](Task`1 task, HttpContext httpContext)
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.<>c__DisplayClass102_2.<<HandleRequestBodyAndCompileRequestDelegateForJson>b__2>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Program.<>c__DisplayClass0_0.<<<Main>$>b__7>d.MoveNext() in C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\InventoryService\InventoryService.Api\Program.cs:line 185
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[2026-02-17 10:19:50.203 +05:30] [INF] [RRLAPTOP] [18] HTTP POST /products/b9eccc98-caf2-4bb6-a789-eee967012f94/adjust-quantity responded 409 in 215.0753 ms
+[2026-02-17 10:20:08.257 +05:30] [INF] [RRLAPTOP] [26] AUTH HEADER RECEIVED: Bearer eyJhbGciOiJIUzI1NiIsInR...
+[2026-02-17 10:20:08.262 +05:30] [INF] [RRLAPTOP] [26] HTTP GET /products/low-stock responded 200 in 7.2602 ms
+[2026-02-17 10:20:17.415 +05:30] [INF] [RRLAPTOP] [26] AUTH HEADER RECEIVED: Bearer eyJhbGciOiJIUzI1NiIsInR...
+[2026-02-17 10:20:17.421 +05:30] [INF] [RRLAPTOP] [26] HTTP GET /products/low-stock responded 200 in 5.3190 ms
+[2026-02-17 10:24:42.421 +05:30] [INF] [RRLAPTOP] [1] Now listening on: http://localhost:5001
+[2026-02-17 10:24:42.553 +05:30] [INF] [RRLAPTOP] [1] Now listening on: https://localhost:5006
+[2026-02-17 10:24:42.683 +05:30] [INF] [RRLAPTOP] [9] AUTH HEADER RECEIVED: Bearer eyJhbGciOiJIUzI1NiIsInR...
+[2026-02-17 10:24:43.772 +05:30] [INF] [RRLAPTOP] [1] Application started. Press Ctrl+C to shut down.
+[2026-02-17 10:24:43.772 +05:30] [INF] [RRLAPTOP] [1] Hosting environment: Development
+[2026-02-17 10:24:43.772 +05:30] [INF] [RRLAPTOP] [1] Content root path: C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\InventoryService\InventoryService.Api
+[2026-02-17 10:24:44.105 +05:30] [INF] [RRLAPTOP] [9] HTTP GET /products responded 200 in 1425.3133 ms
+[2026-02-17 15:37:58.363 +05:30] [INF] [RRLAPTOP] [1] Now listening on: http://localhost:5001
+[2026-02-17 15:37:58.563 +05:30] [INF] [RRLAPTOP] [1] Now listening on: https://localhost:5006
+[2026-02-17 15:37:58.848 +05:30] [INF] [RRLAPTOP] [1] Application started. Press Ctrl+C to shut down.
+[2026-02-17 15:37:58.849 +05:30] [INF] [RRLAPTOP] [1] Hosting environment: Development
+[2026-02-17 15:37:58.850 +05:30] [INF] [RRLAPTOP] [1] Content root path: C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\InventoryService\InventoryService.Api
+[2026-02-17 15:38:00.208 +05:30] [INF] [RRLAPTOP] [8] AUTH HEADER RECEIVED: Bearer eyJhbGciOiJIUzI1NiIsInR...
+[2026-02-17 15:38:02.110 +05:30] [INF] [RRLAPTOP] [8] HTTP GET /products responded 200 in 1903.2757 ms
+[2026-02-17 15:41:54.296 +05:30] [INF] [RRLAPTOP] [17] AUTH HEADER RECEIVED: Bearer eyJhbGciOiJIUzI1NiIsInR...
+[2026-02-17 15:41:54.373 +05:30] [INF] [RRLAPTOP] [17] HTTP GET /products responded 200 in 77.1119 ms
+[2026-02-17 17:41:00.406 +05:30] [INF] [RRLAPTOP] [1] Now listening on: http://localhost:5001
+[2026-02-17 17:41:00.486 +05:30] [INF] [RRLAPTOP] [1] Now listening on: https://localhost:5006
+[2026-02-17 17:41:00.553 +05:30] [INF] [RRLAPTOP] [1] Application started. Press Ctrl+C to shut down.
+[2026-02-17 17:41:00.553 +05:30] [INF] [RRLAPTOP] [1] Hosting environment: Development
+[2026-02-17 17:41:00.553 +05:30] [INF] [RRLAPTOP] [1] Content root path: C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\InventoryService\InventoryService.Api
+[2026-02-17 17:41:01.772 +05:30] [INF] [RRLAPTOP] [13] AUTH HEADER RECEIVED: Bearer eyJhbGciOiJIUzI1NiIsInR...
+[2026-02-17 17:41:03.542 +05:30] [INF] [RRLAPTOP] [13] HTTP GET /products responded 200 in 1769.1216 ms
+[2026-02-17 17:42:29.887 +05:30] [INF] [RRLAPTOP] [13] AUTH HEADER RECEIVED: Bearer eyJhbGciOiJIUzI1NiIsInR...
+[2026-02-17 17:42:29.923 +05:30] [INF] [RRLAPTOP] [13] HTTP GET /products responded 200 in 35.7063 ms

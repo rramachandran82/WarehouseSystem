@@ -1,0 +1,129 @@
+[2026-02-16 14:23:02.956 +05:30] [INF] [RRLAPTOP] [1] Now listening on: http://localhost:5001
+[2026-02-16 14:23:03.085 +05:30] [INF] [RRLAPTOP] [1] Now listening on: https://localhost:5006
+[2026-02-16 14:23:03.267 +05:30] [INF] [RRLAPTOP] [1] Application started. Press Ctrl+C to shut down.
+[2026-02-16 14:23:03.268 +05:30] [INF] [RRLAPTOP] [1] Hosting environment: Development
+[2026-02-16 14:23:03.268 +05:30] [INF] [RRLAPTOP] [1] Content root path: C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\InventoryService\InventoryService.Api
+[2026-02-16 15:54:32.874 +05:30] [INF] [RRLAPTOP] [15] HTTP GET /products responded 401 in 3393.7642 ms
+[2026-02-16 15:58:54.623 +05:30] [INF] [RRLAPTOP] [1] Now listening on: http://localhost:5001
+[2026-02-16 15:58:54.706 +05:30] [INF] [RRLAPTOP] [1] Now listening on: https://localhost:5006
+[2026-02-16 15:58:55.617 +05:30] [INF] [RRLAPTOP] [1] Application started. Press Ctrl+C to shut down.
+[2026-02-16 15:58:55.618 +05:30] [INF] [RRLAPTOP] [1] Hosting environment: Development
+[2026-02-16 15:58:55.618 +05:30] [INF] [RRLAPTOP] [1] Content root path: C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\InventoryService\InventoryService.Api
+[2026-02-16 16:04:24.749 +05:30] [INF] [RRLAPTOP] [1] Now listening on: http://localhost:5001
+[2026-02-16 16:04:24.826 +05:30] [INF] [RRLAPTOP] [1] Now listening on: https://localhost:5006
+[2026-02-16 16:04:24.939 +05:30] [INF] [RRLAPTOP] [1] Application started. Press Ctrl+C to shut down.
+[2026-02-16 16:04:24.949 +05:30] [INF] [RRLAPTOP] [1] Hosting environment: Development
+[2026-02-16 16:04:24.949 +05:30] [INF] [RRLAPTOP] [1] Content root path: C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\InventoryService\InventoryService.Api
+[2026-02-16 16:13:52.814 +05:30] [INF] [RRLAPTOP] [1] Now listening on: http://localhost:5001
+[2026-02-16 16:13:52.923 +05:30] [INF] [RRLAPTOP] [1] Now listening on: https://localhost:5006
+[2026-02-16 16:13:53.058 +05:30] [INF] [RRLAPTOP] [1] Application started. Press Ctrl+C to shut down.
+[2026-02-16 16:13:53.059 +05:30] [INF] [RRLAPTOP] [1] Hosting environment: Development
+[2026-02-16 16:13:53.059 +05:30] [INF] [RRLAPTOP] [1] Content root path: C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\InventoryService\InventoryService.Api
+[2026-02-16 16:24:32.466 +05:30] [INF] [RRLAPTOP] [3] HTTP GET /products/3fa85f64-5717-4562-b3fc-2c963f66afa6 responded 401 in 134.3224 ms
+[2026-02-16 17:11:40.377 +05:30] [INF] [RRLAPTOP] [1] Now listening on: http://localhost:5001
+[2026-02-16 17:11:40.451 +05:30] [INF] [RRLAPTOP] [1] Now listening on: https://localhost:5006
+[2026-02-16 17:11:40.575 +05:30] [INF] [RRLAPTOP] [1] Application started. Press Ctrl+C to shut down.
+[2026-02-16 17:11:40.585 +05:30] [INF] [RRLAPTOP] [1] Hosting environment: Development
+[2026-02-16 17:11:40.586 +05:30] [INF] [RRLAPTOP] [1] Content root path: C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\InventoryService\InventoryService.Api
+[2026-02-16 17:17:13.372 +05:30] [INF] [RRLAPTOP] [3] HTTP GET /products/3fa85f64-5717-4562-b3fc-2c963f66afa6 responded 404 in 2504.6165 ms
+[2026-02-16 17:31:06.434 +05:30] [INF] [RRLAPTOP] [1] Now listening on: http://localhost:5001
+[2026-02-16 17:31:06.541 +05:30] [INF] [RRLAPTOP] [1] Now listening on: https://localhost:5006
+[2026-02-16 17:31:06.701 +05:30] [INF] [RRLAPTOP] [1] Application started. Press Ctrl+C to shut down.
+[2026-02-16 17:31:06.702 +05:30] [INF] [RRLAPTOP] [1] Hosting environment: Development
+[2026-02-16 17:31:06.702 +05:30] [INF] [RRLAPTOP] [1] Content root path: C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\InventoryService\InventoryService.Api
+[2026-02-16 17:32:37.962 +05:30] [INF] [RRLAPTOP] [12] HTTP GET /products/3fa85f64-5717-4562-b3fc-2c963f66afa6 responded 404 in 604.4067 ms
+[2026-02-16 19:54:48.481 +05:30] [INF] [RRLAPTOP] [1] Now listening on: http://localhost:5001
+[2026-02-16 19:54:48.629 +05:30] [INF] [RRLAPTOP] [1] Now listening on: https://localhost:5006
+[2026-02-16 19:54:48.799 +05:30] [INF] [RRLAPTOP] [1] Application started. Press Ctrl+C to shut down.
+[2026-02-16 19:54:48.801 +05:30] [INF] [RRLAPTOP] [1] Hosting environment: Development
+[2026-02-16 19:54:48.803 +05:30] [INF] [RRLAPTOP] [1] Content root path: C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\InventoryService\InventoryService.Api
+[2026-02-16 20:08:49.598 +05:30] [INF] [RRLAPTOP] [1] Now listening on: http://localhost:5001
+[2026-02-16 20:08:49.690 +05:30] [INF] [RRLAPTOP] [1] Now listening on: https://localhost:5006
+[2026-02-16 20:08:49.840 +05:30] [INF] [RRLAPTOP] [1] Application started. Press Ctrl+C to shut down.
+[2026-02-16 20:08:49.841 +05:30] [INF] [RRLAPTOP] [1] Hosting environment: Development
+[2026-02-16 20:08:49.841 +05:30] [INF] [RRLAPTOP] [1] Content root path: C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\InventoryService\InventoryService.Api
+[2026-02-16 20:12:26.684 +05:30] [INF] [RRLAPTOP] [17] HTTP GET /products/3fa85f64-5717-4562-b3fc-2c963f66afa6 responded 404 in 3893.9727 ms
+[2026-02-16 20:13:11.721 +05:30] [INF] [RRLAPTOP] [3] HTTP GET /products/9ae29b11-29c3-472a-be69-f5a343fc6620 responded 404 in 53.0169 ms
+[2026-02-16 20:14:19.080 +05:30] [INF] [RRLAPTOP] [21] HTTP GET /products/de4cbb6f-aa20-40e1-b2fb-59209a186cc8 responded 404 in 23.1528 ms
+[2026-02-16 20:53:16.286 +05:30] [INF] [RRLAPTOP] [1] Now listening on: http://localhost:5001
+[2026-02-16 20:53:16.379 +05:30] [INF] [RRLAPTOP] [1] Now listening on: https://localhost:5006
+[2026-02-16 20:53:16.568 +05:30] [INF] [RRLAPTOP] [1] Application started. Press Ctrl+C to shut down.
+[2026-02-16 20:53:16.569 +05:30] [INF] [RRLAPTOP] [1] Hosting environment: Development
+[2026-02-16 20:53:16.569 +05:30] [INF] [RRLAPTOP] [1] Content root path: C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\InventoryService\InventoryService.Api
+[2026-02-16 20:53:19.999 +05:30] [INF] [RRLAPTOP] [8] HTTP GET /products responded 403 in 2035.0809 ms
+[2026-02-16 21:26:35.932 +05:30] [INF] [RRLAPTOP] [1] Now listening on: http://localhost:5001
+[2026-02-16 21:26:36.019 +05:30] [INF] [RRLAPTOP] [1] Now listening on: https://localhost:5006
+[2026-02-16 21:26:36.165 +05:30] [INF] [RRLAPTOP] [1] Application started. Press Ctrl+C to shut down.
+[2026-02-16 21:26:36.165 +05:30] [INF] [RRLAPTOP] [1] Hosting environment: Development
+[2026-02-16 21:26:36.166 +05:30] [INF] [RRLAPTOP] [1] Content root path: C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\InventoryService\InventoryService.Api
+[2026-02-16 21:26:40.620 +05:30] [INF] [RRLAPTOP] [8] HTTP GET /products responded 200 in 2693.0356 ms
+[2026-02-16 21:32:18.816 +05:30] [INF] [RRLAPTOP] [12] HTTP GET /products/de2bd0d2-5c5d-46eb-af56-10e3931989ef responded 200 in 203.7400 ms
+[2026-02-16 21:32:18.905 +05:30] [INF] [RRLAPTOP] [16] Reserve called. Authenticated=true. Role=Service
+[2026-02-16 21:32:19.150 +05:30] [INF] [RRLAPTOP] [16] HTTP POST /products/de2bd0d2-5c5d-46eb-af56-10e3931989ef/reserve responded 200 in 283.8145 ms
+[2026-02-16 21:48:33.562 +05:30] [INF] [RRLAPTOP] [16] HTTP GET /products responded 401 in 170.1590 ms
+[2026-02-16 21:50:53.649 +05:30] [INF] [RRLAPTOP] [13] HTTP GET /products responded 401 in 2.2942 ms
+[2026-02-16 21:51:46.491 +05:30] [INF] [RRLAPTOP] [15] HTTP GET /products responded 401 in 5.2564 ms
+[2026-02-16 22:05:18.385 +05:30] [INF] [RRLAPTOP] [1] Now listening on: http://localhost:5001
+[2026-02-16 22:05:18.481 +05:30] [INF] [RRLAPTOP] [1] Now listening on: https://localhost:5006
+[2026-02-16 22:05:18.595 +05:30] [INF] [RRLAPTOP] [1] Application started. Press Ctrl+C to shut down.
+[2026-02-16 22:05:18.595 +05:30] [INF] [RRLAPTOP] [1] Hosting environment: Development
+[2026-02-16 22:05:18.596 +05:30] [INF] [RRLAPTOP] [1] Content root path: C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\InventoryService\InventoryService.Api
+[2026-02-16 22:05:19.814 +05:30] [INF] [RRLAPTOP] [9] AUTH HEADER RECEIVED: Bearer eyJhbGciOiJIUzI1NiIsInR...
+[2026-02-16 22:05:22.314 +05:30] [INF] [RRLAPTOP] [9] HTTP GET /products responded 200 in 2499.2587 ms
+[2026-02-16 22:08:25.912 +05:30] [WRN] [RRLAPTOP] [13] NO AUTH HEADER RECEIVED
+[2026-02-16 22:08:25.989 +05:30] [INF] [RRLAPTOP] [13] HTTP GET /products responded 401 in 79.5471 ms
+[2026-02-16 22:25:37.428 +05:30] [INF] [RRLAPTOP] [1] Now listening on: http://localhost:5001
+[2026-02-16 22:25:37.498 +05:30] [INF] [RRLAPTOP] [1] Now listening on: https://localhost:5006
+[2026-02-16 22:25:37.600 +05:30] [INF] [RRLAPTOP] [1] Application started. Press Ctrl+C to shut down.
+[2026-02-16 22:25:37.600 +05:30] [INF] [RRLAPTOP] [1] Hosting environment: Development
+[2026-02-16 22:25:37.600 +05:30] [INF] [RRLAPTOP] [1] Content root path: C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\InventoryService\InventoryService.Api
+[2026-02-16 22:25:38.974 +05:30] [INF] [RRLAPTOP] [14] AUTH HEADER RECEIVED: Bearer eyJhbGciOiJIUzI1NiIsInR...
+[2026-02-16 22:25:40.936 +05:30] [INF] [RRLAPTOP] [14] HTTP GET /products responded 200 in 1961.5697 ms
+[2026-02-16 22:28:15.157 +05:30] [WRN] [RRLAPTOP] [3] NO AUTH HEADER RECEIVED
+[2026-02-16 22:28:15.197 +05:30] [INF] [RRLAPTOP] [3] HTTP GET /products responded 401 in 42.4149 ms
+[2026-02-16 22:29:01.703 +05:30] [WRN] [RRLAPTOP] [20] NO AUTH HEADER RECEIVED
+[2026-02-16 22:29:01.719 +05:30] [INF] [RRLAPTOP] [20] HTTP GET /products responded 401 in 16.0262 ms
+[2026-02-16 22:32:05.694 +05:30] [WRN] [RRLAPTOP] [21] NO AUTH HEADER RECEIVED
+[2026-02-16 22:32:05.702 +05:30] [INF] [RRLAPTOP] [21] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 8.1264 ms
+[2026-02-16 22:32:35.082 +05:30] [WRN] [RRLAPTOP] [3] NO AUTH HEADER RECEIVED
+[2026-02-16 22:32:35.087 +05:30] [INF] [RRLAPTOP] [3] HTTP GET /products responded 401 in 4.4168 ms
+[2026-02-16 22:37:11.096 +05:30] [INF] [RRLAPTOP] [1] Now listening on: http://localhost:5001
+[2026-02-16 22:37:11.169 +05:30] [INF] [RRLAPTOP] [1] Now listening on: https://localhost:5006
+[2026-02-16 22:37:11.261 +05:30] [INF] [RRLAPTOP] [1] Application started. Press Ctrl+C to shut down.
+[2026-02-16 22:37:11.261 +05:30] [INF] [RRLAPTOP] [1] Hosting environment: Development
+[2026-02-16 22:37:11.261 +05:30] [INF] [RRLAPTOP] [1] Content root path: C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\InventoryService\InventoryService.Api
+[2026-02-16 22:37:12.859 +05:30] [INF] [RRLAPTOP] [9] AUTH HEADER RECEIVED: Bearer eyJhbGciOiJIUzI1NiIsInR...
+[2026-02-16 22:37:14.860 +05:30] [INF] [RRLAPTOP] [9] HTTP GET /products responded 200 in 2000.3959 ms
+[2026-02-16 22:39:43.486 +05:30] [INF] [RRLAPTOP] [13] AUTH HEADER RECEIVED: Bearer eyJhbGciOiJIUzI1NiIsInR...
+[2026-02-16 22:39:43.657 +05:30] [INF] [RRLAPTOP] [13] HTTP GET /products responded 200 in 170.6538 ms
+[2026-02-16 22:41:12.428 +05:30] [INF] [RRLAPTOP] [3] AUTH HEADER RECEIVED: Bearer eyJhbGciOiJIUzI1NiIsInR...
+[2026-02-16 22:41:12.476 +05:30] [INF] [RRLAPTOP] [3] HTTP GET /products/search responded 200 in 47.8298 ms
+[2026-02-16 22:41:45.833 +05:30] [INF] [RRLAPTOP] [20] AUTH HEADER RECEIVED: Bearer eyJhbGciOiJIUzI1NiIsInR...
+[2026-02-16 22:41:45.848 +05:30] [INF] [RRLAPTOP] [20] HTTP GET /products/low-stock responded 403 in 15.6979 ms
+[2026-02-16 22:42:27.168 +05:30] [INF] [RRLAPTOP] [23] AUTH HEADER RECEIVED: Bearer eyJhbGciOiJIUzI1NiIsInR...
+[2026-02-16 22:42:27.171 +05:30] [INF] [RRLAPTOP] [23] HTTP GET /products/35a95e0b-9b82-4ec7-8bbe-b23731de2973 responded 403 in 3.0677 ms
+[2026-02-16 22:55:52.956 +05:30] [INF] [RRLAPTOP] [1] Now listening on: http://localhost:5001
+[2026-02-16 22:55:53.052 +05:30] [INF] [RRLAPTOP] [1] Now listening on: https://localhost:5006
+[2026-02-16 22:55:53.158 +05:30] [INF] [RRLAPTOP] [1] Application started. Press Ctrl+C to shut down.
+[2026-02-16 22:55:53.159 +05:30] [INF] [RRLAPTOP] [1] Hosting environment: Development
+[2026-02-16 22:55:53.159 +05:30] [INF] [RRLAPTOP] [1] Content root path: C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\InventoryService\InventoryService.Api
+[2026-02-16 22:55:54.537 +05:30] [INF] [RRLAPTOP] [9] AUTH HEADER RECEIVED: Bearer eyJhbGciOiJIUzI1NiIsInR...
+[2026-02-16 22:55:56.653 +05:30] [INF] [RRLAPTOP] [9] HTTP GET /products responded 200 in 2114.5335 ms
+[2026-02-16 22:57:25.218 +05:30] [INF] [RRLAPTOP] [13] AUTH HEADER RECEIVED: Bearer eyJhbGciOiJIUzI1NiIsInR...
+[2026-02-16 22:57:25.283 +05:30] [INF] [RRLAPTOP] [13] HTTP GET /products/low-stock responded 200 in 65.0655 ms
+[2026-02-16 22:58:06.455 +05:30] [INF] [RRLAPTOP] [3] AUTH HEADER RECEIVED: Bearer eyJhbGciOiJIUzI1NiIsInR...
+[2026-02-16 22:58:06.504 +05:30] [INF] [RRLAPTOP] [3] HTTP GET /products responded 200 in 49.2311 ms
+[2026-02-16 23:15:00.317 +05:30] [INF] [RRLAPTOP] [12] AUTH HEADER RECEIVED: Bearer eyJhbGciOiJIUzI1NiIsInR...
+[2026-02-16 23:15:00.530 +05:30] [INF] [RRLAPTOP] [12] HTTP POST /products responded 201 in 214.0306 ms
+[2026-02-16 23:16:21.325 +05:30] [INF] [RRLAPTOP] [16] AUTH HEADER RECEIVED: Bearer eyJhbGciOiJIUzI1NiIsInR...
+[2026-02-16 23:16:21.439 +05:30] [INF] [RRLAPTOP] [16] HTTP PUT /products/3248232c-0aa1-4e22-ab58-82139700b098 responded 200 in 114.3796 ms
+[2026-02-16 23:17:00.527 +05:30] [INF] [RRLAPTOP] [13] AUTH HEADER RECEIVED: Bearer eyJhbGciOiJIUzI1NiIsInR...
+[2026-02-16 23:17:00.574 +05:30] [INF] [RRLAPTOP] [13] HTTP GET /products/search responded 200 in 47.7425 ms
+[2026-02-16 23:18:20.915 +05:30] [INF] [RRLAPTOP] [22] AUTH HEADER RECEIVED: Bearer eyJhbGciOiJIUzI1NiIsInR...
+[2026-02-16 23:18:20.934 +05:30] [INF] [RRLAPTOP] [22] GET /products/"3248232c-0aa1-4e22-ab58-82139700b098" Auth=true Claims=http://schemas.xmlsoap.org/ws/2005/05/identity/claims/name=admin, customer_id=admin, http://schemas.microsoft.com/ws/2008/06/identity/claims/role=Admin, exp=1771291577, iss=OrderService, aud=WarehouseClients
+[2026-02-16 23:18:20.955 +05:30] [INF] [RRLAPTOP] [22] HTTP GET /products/3248232c-0aa1-4e22-ab58-82139700b098 responded 200 in 40.2007 ms
+[2026-02-16 23:19:12.721 +05:30] [INF] [RRLAPTOP] [26] AUTH HEADER RECEIVED: Bearer eyJhbGciOiJIUzI1NiIsInR...
+[2026-02-16 23:19:12.763 +05:30] [INF] [RRLAPTOP] [26] HTTP DELETE /products/3248232c-0aa1-4e22-ab58-82139700b098 responded 204 in 42.0249 ms
+[2026-02-16 23:19:38.222 +05:30] [INF] [RRLAPTOP] [26] AUTH HEADER RECEIVED: Bearer eyJhbGciOiJIUzI1NiIsInR...
+[2026-02-16 23:19:38.223 +05:30] [INF] [RRLAPTOP] [26] GET /products/"3248232c-0aa1-4e22-ab58-82139700b098" Auth=true Claims=http://schemas.xmlsoap.org/ws/2005/05/identity/claims/name=admin, customer_id=admin, http://schemas.microsoft.com/ws/2008/06/identity/claims/role=Admin, exp=1771291577, iss=OrderService, aud=WarehouseClients
+[2026-02-16 23:19:38.230 +05:30] [INF] [RRLAPTOP] [26] HTTP GET /products/3248232c-0aa1-4e22-ab58-82139700b098 responded 404 in 7.9165 ms

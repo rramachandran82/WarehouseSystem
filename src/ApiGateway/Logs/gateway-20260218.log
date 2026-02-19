@@ -1,0 +1,66 @@
+2026-02-18 01:41:02.341 +05:30 [INF] Loading proxy data from config.
+2026-02-18 01:41:03.727 +05:30 [INF] Now listening on: http://localhost:5000
+2026-02-18 01:41:03.732 +05:30 [INF] Now listening on: https://localhost:5005
+2026-02-18 01:41:04.191 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-02-18 01:41:04.223 +05:30 [INF] Hosting environment: Development
+2026-02-18 01:41:04.239 +05:30 [INF] Content root path: C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\ApiGateway
+2026-02-18 08:21:41.722 +05:30 [INF] Loading proxy data from config.
+2026-02-18 08:21:42.732 +05:30 [INF] Now listening on: http://localhost:5000
+2026-02-18 08:21:42.738 +05:30 [INF] Now listening on: https://localhost:5005
+2026-02-18 08:21:42.896 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-02-18 08:21:42.897 +05:30 [INF] Hosting environment: Development
+2026-02-18 08:21:42.903 +05:30 [INF] Content root path: C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\ApiGateway
+2026-02-18 12:38:53.977 +05:30 [INF] Loading proxy data from config.
+2026-02-18 12:38:55.465 +05:30 [INF] Now listening on: http://localhost:5000
+2026-02-18 12:38:55.468 +05:30 [INF] Now listening on: https://localhost:5005
+2026-02-18 12:38:55.654 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-02-18 12:38:55.656 +05:30 [INF] Hosting environment: Development
+2026-02-18 12:38:55.658 +05:30 [INF] Content root path: C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\ApiGateway
+2026-02-18 20:47:26.495 +05:30 [INF] Loading proxy data from config.
+2026-02-18 20:47:27.354 +05:30 [INF] Now listening on: http://localhost:5000
+2026-02-18 20:47:27.362 +05:30 [INF] Now listening on: https://localhost:5005
+2026-02-18 20:47:27.521 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-02-18 20:47:27.524 +05:30 [INF] Hosting environment: Development
+2026-02-18 20:47:27.525 +05:30 [INF] Content root path: C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\ApiGateway
+2026-02-18 22:52:14.453 +05:30 [INF] Loading proxy data from config.
+2026-02-18 22:52:16.240 +05:30 [INF] Now listening on: http://localhost:5000
+2026-02-18 22:52:16.248 +05:30 [INF] Now listening on: https://localhost:5005
+2026-02-18 22:52:16.535 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-02-18 22:52:16.542 +05:30 [INF] Hosting environment: Development
+2026-02-18 22:52:16.547 +05:30 [INF] Content root path: C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\ApiGateway
+2026-02-18 22:53:08.954 +05:30 [INF] Proxying to http://localhost:5001/products?page=1&pageSize=20 HTTP/2 RequestVersionOrLower 
+2026-02-18 22:53:09.092 +05:30 [INF] Received HTTP/1.1 response 200.
+2026-02-18 22:53:09.219 +05:30 [INF] Proxying to http://localhost:5002/orders?page=1&pageSize=20 HTTP/2 RequestVersionOrLower 
+2026-02-18 22:53:09.265 +05:30 [INF] Received HTTP/1.1 response 200.
+2026-02-18 22:53:09.336 +05:30 [INF] Proxying to http://localhost:5002/orders HTTP/2 RequestVersionOrLower 
+2026-02-18 22:53:09.417 +05:30 [INF] Received HTTP/1.1 response 500.
+2026-02-18 23:05:01.183 +05:30 [INF] Proxying to http://localhost:5001/products?page=1&pageSize=20 HTTP/2 RequestVersionOrLower 
+2026-02-18 23:05:01.242 +05:30 [INF] Received HTTP/1.1 response 200.
+2026-02-18 23:05:01.304 +05:30 [INF] Proxying to http://localhost:5002/orders?page=1&pageSize=20 HTTP/2 RequestVersionOrLower 
+2026-02-18 23:05:01.339 +05:30 [INF] Received HTTP/1.1 response 200.
+2026-02-18 23:05:01.430 +05:30 [INF] Proxying to http://localhost:5002/orders HTTP/2 RequestVersionOrLower 
+2026-02-18 23:05:01.472 +05:30 [INF] Received HTTP/1.1 response 201.
+2026-02-18 23:06:38.697 +05:30 [INF] Proxying to http://localhost:5001/products?page=1&pageSize=20 HTTP/2 RequestVersionOrLower 
+2026-02-18 23:06:38.740 +05:30 [INF] Received HTTP/1.1 response 200.
+2026-02-18 23:06:38.806 +05:30 [INF] Proxying to http://localhost:5002/orders?page=1&pageSize=20 HTTP/2 RequestVersionOrLower 
+2026-02-18 23:06:38.831 +05:30 [INF] Received HTTP/1.1 response 200.
+2026-02-18 23:06:38.903 +05:30 [INF] Proxying to http://localhost:5002/orders HTTP/2 RequestVersionOrLower 
+2026-02-18 23:06:38.929 +05:30 [INF] Received HTTP/1.1 response 201.
+2026-02-18 23:47:41.284 +05:30 [INF] Loading proxy data from config.
+2026-02-18 23:47:42.437 +05:30 [INF] Now listening on: http://localhost:5000
+2026-02-18 23:47:42.460 +05:30 [INF] Now listening on: https://localhost:5005
+2026-02-18 23:47:42.634 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-02-18 23:47:42.637 +05:30 [INF] Hosting environment: Development
+2026-02-18 23:47:42.639 +05:30 [INF] Content root path: C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\ApiGateway
+2026-02-18 23:48:46.925 +05:30 [INF] Loading proxy data from config.
+2026-02-18 23:48:47.908 +05:30 [INF] Now listening on: http://localhost:5000
+2026-02-18 23:48:47.912 +05:30 [INF] Now listening on: https://localhost:5005
+2026-02-18 23:48:48.066 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-02-18 23:48:48.090 +05:30 [INF] Hosting environment: Development
+2026-02-18 23:48:48.092 +05:30 [INF] Content root path: C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\ApiGateway
+2026-02-18 23:50:55.081 +05:30 [INF] Proxying to http://localhost:5001/products?page=1&pageSize=20 HTTP/2 RequestVersionOrLower 
+2026-02-18 23:50:55.139 +05:30 [INF] Received HTTP/1.1 response 200.
+2026-02-18 23:50:55.246 +05:30 [INF] Proxying to http://localhost:5002/orders?page=1&pageSize=20 HTTP/2 RequestVersionOrLower 
+2026-02-18 23:50:55.281 +05:30 [INF] Received HTTP/1.1 response 200.
+2026-02-18 23:50:55.378 +05:30 [INF] Proxying to http://localhost:5002/orders HTTP/2 RequestVersionOrLower 
+2026-02-18 23:50:55.434 +05:30 [INF] Received HTTP/1.1 response 201.

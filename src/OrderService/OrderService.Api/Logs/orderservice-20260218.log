@@ -1,0 +1,221 @@
+[2026-02-18 08:23:11.451 +05:30] [INF] [RRLAPTOP] [13] HTTP POST /auth/token responded 200 in 630.9957 ms
+[2026-02-18 08:23:47.588 +05:30] [INF] [RRLAPTOP] [16] HTTP GET /orders responded 200 in 587.3936 ms
+[2026-02-18 12:56:47.064 +05:30] [INF] [RRLAPTOP] [8] HTTP POST /auth/token responded 200 in 1888.2454 ms
+[2026-02-18 12:57:24.091 +05:30] [INF] [RRLAPTOP] [13] HTTP GET /orders responded 200 in 1028.9522 ms
+[2026-02-18 12:59:48.871 +05:30] [INF] [RRLAPTOP] [16] HTTP GET /orders responded 200 in 76.8755 ms
+[2026-02-18 13:00:05.570 +05:30] [INF] [RRLAPTOP] [21] HTTP GET /orders responded 200 in 31.6322 ms
+[2026-02-18 13:02:06.085 +05:30] [INF] [RRLAPTOP] [19] HTTP GET /orders/35fd5163-432e-457a-93f3-6beddde3f85f responded 404 in 61.0062 ms
+[2026-02-18 13:08:12.594 +05:30] [INF] [RRLAPTOP] [23] HTTP GET /orders/7132a0fa-a14a-4c5f-9cf1-43e706a15664 responded 200 in 37.3594 ms
+[2026-02-18 20:50:30.865 +05:30] [INF] [RRLAPTOP] [3] HTTP POST /auth/register responded 201 in 1116.9269 ms
+[2026-02-18 20:51:14.458 +05:30] [INF] [RRLAPTOP] [23] HTTP POST /auth/token responded 200 in 176.4112 ms
+[2026-02-18 20:52:00.236 +05:30] [INF] [RRLAPTOP] [18] HTTP GET /orders responded 200 in 324.0201 ms
+[2026-02-18 20:56:54.510 +05:30] [INF] [RRLAPTOP] [20] HTTP POST /orders responded 403 in 47.5389 ms
+[2026-02-18 22:53:06.853 +05:30] [INF] [RRLAPTOP] [14] HTTP POST /auth/register responded 201 in 1224.8335 ms
+[2026-02-18 22:53:07.157 +05:30] [INF] [RRLAPTOP] [14] HTTP POST /auth/token responded 200 in 179.2524 ms
+[2026-02-18 22:53:07.269 +05:30] [INF] [RRLAPTOP] [13] HTTP POST /auth/register responded 201 in 48.7267 ms
+[2026-02-18 22:53:07.361 +05:30] [INF] [RRLAPTOP] [13] HTTP POST /auth/token responded 200 in 32.8633 ms
+[2026-02-18 22:53:07.654 +05:30] [ERR] [RRLAPTOP] [14] An unhandled exception has occurred while executing the request.
+Microsoft.AspNetCore.Http.BadHttpRequestException: Failed to read parameter "CreateOrderRequest req" from the request body as JSON.
+ ---> System.Text.Json.JsonException: The JSON value could not be converted to OrderService.Application.Contracts.OrderItemRequest. Path: $.items[0].productId | LineNumber: 3 | BytePositionInLine: 21.
+ ---> System.FormatException: The JSON value is not in a supported Guid format.
+   at System.Text.Json.ThrowHelper.ThrowFormatException(DataType dataType)
+   at System.Text.Json.Utf8JsonReader.GetGuid()
+   at System.Text.Json.Serialization.JsonConverter`1.TryRead(Utf8JsonReader& reader, Type typeToConvert, JsonSerializerOptions options, ReadStack& state, T& value, Boolean& isPopulatedValue)
+   at System.Text.Json.Serialization.Converters.SmallObjectWithParameterizedConstructorConverter`5.TryRead[TArg](ReadStack& state, Utf8JsonReader& reader, JsonParameterInfo jsonParameterInfo, TArg& arg)
+   at System.Text.Json.Serialization.Converters.SmallObjectWithParameterizedConstructorConverter`5.ReadAndCacheConstructorArgument(ReadStack& state, Utf8JsonReader& reader, JsonParameterInfo jsonParameterInfo)
+   at System.Text.Json.Serialization.Converters.ObjectWithParameterizedConstructorConverter`1.ReadConstructorArgumentsWithContinuation(ReadStack& state, Utf8JsonReader& reader, JsonSerializerOptions options)
+   at System.Text.Json.Serialization.Converters.ObjectWithParameterizedConstructorConverter`1.OnTryRead(Utf8JsonReader& reader, Type typeToConvert, JsonSerializerOptions options, ReadStack& state, T& value)
+   at System.Text.Json.Serialization.JsonConverter`1.TryRead(Utf8JsonReader& reader, Type typeToConvert, JsonSerializerOptions options, ReadStack& state, T& value, Boolean& isPopulatedValue)
+   at System.Text.Json.Serialization.JsonCollectionConverter`2.OnTryRead(Utf8JsonReader& reader, Type typeToConvert, JsonSerializerOptions options, ReadStack& state, TCollection& value)
+   at System.Text.Json.Serialization.JsonConverter`1.TryRead(Utf8JsonReader& reader, Type typeToConvert, JsonSerializerOptions options, ReadStack& state, T& value, Boolean& isPopulatedValue)
+   at System.Text.Json.Serialization.Converters.SmallObjectWithParameterizedConstructorConverter`5.TryRead[TArg](ReadStack& state, Utf8JsonReader& reader, JsonParameterInfo jsonParameterInfo, TArg& arg)
+   at System.Text.Json.Serialization.Converters.SmallObjectWithParameterizedConstructorConverter`5.ReadAndCacheConstructorArgument(ReadStack& state, Utf8JsonReader& reader, JsonParameterInfo jsonParameterInfo)
+   at System.Text.Json.Serialization.Converters.ObjectWithParameterizedConstructorConverter`1.ReadConstructorArgumentsWithContinuation(ReadStack& state, Utf8JsonReader& reader, JsonSerializerOptions options)
+   at System.Text.Json.Serialization.Converters.ObjectWithParameterizedConstructorConverter`1.OnTryRead(Utf8JsonReader& reader, Type typeToConvert, JsonSerializerOptions options, ReadStack& state, T& value)
+   at System.Text.Json.Serialization.JsonConverter`1.TryRead(Utf8JsonReader& reader, Type typeToConvert, JsonSerializerOptions options, ReadStack& state, T& value, Boolean& isPopulatedValue)
+   at System.Text.Json.Serialization.JsonConverter`1.ReadCore(Utf8JsonReader& reader, JsonSerializerOptions options, ReadStack& state)
+   --- End of inner exception stack trace ---
+   at System.Text.Json.ThrowHelper.ReThrowWithPath(ReadStack& state, Utf8JsonReader& reader, Exception ex)
+   at System.Text.Json.Serialization.JsonConverter`1.ReadCore(Utf8JsonReader& reader, JsonSerializerOptions options, ReadStack& state)
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo`1.ContinueDeserialize(ReadBufferState& bufferState, JsonReaderState& jsonReaderState, ReadStack& readStack)
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo`1.DeserializeAsync(Stream utf8Json, CancellationToken cancellationToken)
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo`1.DeserializeAsObjectAsync(Stream utf8Json, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Http.HttpRequestJsonExtensions.ReadFromJsonAsync(HttpRequest request, JsonTypeInfo jsonTypeInfo, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Http.HttpRequestJsonExtensions.ReadFromJsonAsync(HttpRequest request, JsonTypeInfo jsonTypeInfo, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.<HandleRequestBodyAndCompileRequestDelegateForJson>g__TryReadBodyAsync|102_0(HttpContext httpContext, Type bodyType, String parameterTypeName, String parameterName, Boolean allowEmptyRequestBody, Boolean throwOnBadRequest, JsonTypeInfo jsonTypeInfo)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.Log.InvalidJsonRequestBody(HttpContext httpContext, String parameterTypeName, String parameterName, Exception exception, Boolean shouldThrow)
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.<HandleRequestBodyAndCompileRequestDelegateForJson>g__TryReadBodyAsync|102_0(HttpContext httpContext, Type bodyType, String parameterTypeName, String parameterName, Boolean allowEmptyRequestBody, Boolean throwOnBadRequest, JsonTypeInfo jsonTypeInfo)
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.<>c__DisplayClass102_2.<<HandleRequestBodyAndCompileRequestDelegateForJson>b__2>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[2026-02-18 22:53:07.726 +05:30] [ERR] [RRLAPTOP] [14] HTTP POST /orders responded 500 in 300.2857 ms
+[2026-02-18 22:53:07.827 +05:30] [ERR] [RRLAPTOP] [17] An unhandled exception has occurred while executing the request.
+Microsoft.AspNetCore.Http.BadHttpRequestException: Failed to read parameter "CreateOrderRequest req" from the request body as JSON.
+ ---> System.Text.Json.JsonException: The JSON value could not be converted to OrderService.Application.Contracts.OrderItemRequest. Path: $.items[0].productId | LineNumber: 3 | BytePositionInLine: 21.
+ ---> System.FormatException: The JSON value is not in a supported Guid format.
+   at System.Text.Json.ThrowHelper.ThrowFormatException(DataType dataType)
+   at System.Text.Json.Utf8JsonReader.GetGuid()
+   at System.Text.Json.Serialization.JsonConverter`1.TryRead(Utf8JsonReader& reader, Type typeToConvert, JsonSerializerOptions options, ReadStack& state, T& value, Boolean& isPopulatedValue)
+   at System.Text.Json.Serialization.Converters.SmallObjectWithParameterizedConstructorConverter`5.TryRead[TArg](ReadStack& state, Utf8JsonReader& reader, JsonParameterInfo jsonParameterInfo, TArg& arg)
+   at System.Text.Json.Serialization.Converters.SmallObjectWithParameterizedConstructorConverter`5.ReadAndCacheConstructorArgument(ReadStack& state, Utf8JsonReader& reader, JsonParameterInfo jsonParameterInfo)
+   at System.Text.Json.Serialization.Converters.ObjectWithParameterizedConstructorConverter`1.ReadConstructorArgumentsWithContinuation(ReadStack& state, Utf8JsonReader& reader, JsonSerializerOptions options)
+   at System.Text.Json.Serialization.Converters.ObjectWithParameterizedConstructorConverter`1.OnTryRead(Utf8JsonReader& reader, Type typeToConvert, JsonSerializerOptions options, ReadStack& state, T& value)
+   at System.Text.Json.Serialization.JsonConverter`1.TryRead(Utf8JsonReader& reader, Type typeToConvert, JsonSerializerOptions options, ReadStack& state, T& value, Boolean& isPopulatedValue)
+   at System.Text.Json.Serialization.JsonCollectionConverter`2.OnTryRead(Utf8JsonReader& reader, Type typeToConvert, JsonSerializerOptions options, ReadStack& state, TCollection& value)
+   at System.Text.Json.Serialization.JsonConverter`1.TryRead(Utf8JsonReader& reader, Type typeToConvert, JsonSerializerOptions options, ReadStack& state, T& value, Boolean& isPopulatedValue)
+   at System.Text.Json.Serialization.Converters.SmallObjectWithParameterizedConstructorConverter`5.TryRead[TArg](ReadStack& state, Utf8JsonReader& reader, JsonParameterInfo jsonParameterInfo, TArg& arg)
+   at System.Text.Json.Serialization.Converters.SmallObjectWithParameterizedConstructorConverter`5.ReadAndCacheConstructorArgument(ReadStack& state, Utf8JsonReader& reader, JsonParameterInfo jsonParameterInfo)
+   at System.Text.Json.Serialization.Converters.ObjectWithParameterizedConstructorConverter`1.ReadConstructorArgumentsWithContinuation(ReadStack& state, Utf8JsonReader& reader, JsonSerializerOptions options)
+   at System.Text.Json.Serialization.Converters.ObjectWithParameterizedConstructorConverter`1.OnTryRead(Utf8JsonReader& reader, Type typeToConvert, JsonSerializerOptions options, ReadStack& state, T& value)
+   at System.Text.Json.Serialization.JsonConverter`1.TryRead(Utf8JsonReader& reader, Type typeToConvert, JsonSerializerOptions options, ReadStack& state, T& value, Boolean& isPopulatedValue)
+   at System.Text.Json.Serialization.JsonConverter`1.ReadCore(Utf8JsonReader& reader, JsonSerializerOptions options, ReadStack& state)
+   --- End of inner exception stack trace ---
+   at System.Text.Json.ThrowHelper.ReThrowWithPath(ReadStack& state, Utf8JsonReader& reader, Exception ex)
+   at System.Text.Json.Serialization.JsonConverter`1.ReadCore(Utf8JsonReader& reader, JsonSerializerOptions options, ReadStack& state)
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo`1.ContinueDeserialize(ReadBufferState& bufferState, JsonReaderState& jsonReaderState, ReadStack& readStack)
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo`1.DeserializeAsync(Stream utf8Json, CancellationToken cancellationToken)
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo`1.DeserializeAsObjectAsync(Stream utf8Json, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Http.HttpRequestJsonExtensions.ReadFromJsonAsync(HttpRequest request, JsonTypeInfo jsonTypeInfo, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Http.HttpRequestJsonExtensions.ReadFromJsonAsync(HttpRequest request, JsonTypeInfo jsonTypeInfo, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.<HandleRequestBodyAndCompileRequestDelegateForJson>g__TryReadBodyAsync|102_0(HttpContext httpContext, Type bodyType, String parameterTypeName, String parameterName, Boolean allowEmptyRequestBody, Boolean throwOnBadRequest, JsonTypeInfo jsonTypeInfo)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.Log.InvalidJsonRequestBody(HttpContext httpContext, String parameterTypeName, String parameterName, Exception exception, Boolean shouldThrow)
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.<HandleRequestBodyAndCompileRequestDelegateForJson>g__TryReadBodyAsync|102_0(HttpContext httpContext, Type bodyType, String parameterTypeName, String parameterName, Boolean allowEmptyRequestBody, Boolean throwOnBadRequest, JsonTypeInfo jsonTypeInfo)
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.<>c__DisplayClass102_2.<<HandleRequestBodyAndCompileRequestDelegateForJson>b__2>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[2026-02-18 22:53:07.830 +05:30] [ERR] [RRLAPTOP] [17] HTTP POST /orders responded 500 in 15.2168 ms
+[2026-02-18 22:53:08.208 +05:30] [INF] [RRLAPTOP] [14] HTTP GET /orders responded 200 in 294.5597 ms
+[2026-02-18 22:53:08.343 +05:30] [INF] [RRLAPTOP] [14] HTTP GET /orders responded 200 in 68.8839 ms
+[2026-02-18 22:53:08.451 +05:30] [INF] [RRLAPTOP] [17] HTTP GET /orders/ responded 200 in 30.3732 ms
+[2026-02-18 22:53:08.539 +05:30] [INF] [RRLAPTOP] [14] HTTP PATCH /orders//status responded 404 in 8.4631 ms
+[2026-02-18 22:53:08.601 +05:30] [INF] [RRLAPTOP] [14] HTTP PATCH /orders//status responded 404 in 0.5556 ms
+[2026-02-18 22:53:08.763 +05:30] [INF] [RRLAPTOP] [14] HTTP GET /orders responded 200 in 82.1952 ms
+[2026-02-18 22:53:09.264 +05:30] [INF] [RRLAPTOP] [13] HTTP GET /orders responded 200 in 24.5536 ms
+[2026-02-18 22:53:09.410 +05:30] [ERR] [RRLAPTOP] [18] An unhandled exception has occurred while executing the request.
+Microsoft.AspNetCore.Http.BadHttpRequestException: Failed to read parameter "CreateOrderRequest req" from the request body as JSON.
+ ---> System.Text.Json.JsonException: The JSON value could not be converted to OrderService.Application.Contracts.OrderItemRequest. Path: $.items[0].productId | LineNumber: 3 | BytePositionInLine: 21.
+ ---> System.FormatException: The JSON value is not in a supported Guid format.
+   at System.Text.Json.ThrowHelper.ThrowFormatException(DataType dataType)
+   at System.Text.Json.Utf8JsonReader.GetGuid()
+   at System.Text.Json.Serialization.JsonConverter`1.TryRead(Utf8JsonReader& reader, Type typeToConvert, JsonSerializerOptions options, ReadStack& state, T& value, Boolean& isPopulatedValue)
+   at System.Text.Json.Serialization.Converters.SmallObjectWithParameterizedConstructorConverter`5.TryRead[TArg](ReadStack& state, Utf8JsonReader& reader, JsonParameterInfo jsonParameterInfo, TArg& arg)
+   at System.Text.Json.Serialization.Converters.SmallObjectWithParameterizedConstructorConverter`5.ReadAndCacheConstructorArgument(ReadStack& state, Utf8JsonReader& reader, JsonParameterInfo jsonParameterInfo)
+   at System.Text.Json.Serialization.Converters.ObjectWithParameterizedConstructorConverter`1.ReadConstructorArgumentsWithContinuation(ReadStack& state, Utf8JsonReader& reader, JsonSerializerOptions options)
+   at System.Text.Json.Serialization.Converters.ObjectWithParameterizedConstructorConverter`1.OnTryRead(Utf8JsonReader& reader, Type typeToConvert, JsonSerializerOptions options, ReadStack& state, T& value)
+   at System.Text.Json.Serialization.JsonConverter`1.TryRead(Utf8JsonReader& reader, Type typeToConvert, JsonSerializerOptions options, ReadStack& state, T& value, Boolean& isPopulatedValue)
+   at System.Text.Json.Serialization.JsonCollectionConverter`2.OnTryRead(Utf8JsonReader& reader, Type typeToConvert, JsonSerializerOptions options, ReadStack& state, TCollection& value)
+   at System.Text.Json.Serialization.JsonConverter`1.TryRead(Utf8JsonReader& reader, Type typeToConvert, JsonSerializerOptions options, ReadStack& state, T& value, Boolean& isPopulatedValue)
+   at System.Text.Json.Serialization.Converters.SmallObjectWithParameterizedConstructorConverter`5.TryRead[TArg](ReadStack& state, Utf8JsonReader& reader, JsonParameterInfo jsonParameterInfo, TArg& arg)
+   at System.Text.Json.Serialization.Converters.SmallObjectWithParameterizedConstructorConverter`5.ReadAndCacheConstructorArgument(ReadStack& state, Utf8JsonReader& reader, JsonParameterInfo jsonParameterInfo)
+   at System.Text.Json.Serialization.Converters.ObjectWithParameterizedConstructorConverter`1.ReadConstructorArgumentsWithContinuation(ReadStack& state, Utf8JsonReader& reader, JsonSerializerOptions options)
+   at System.Text.Json.Serialization.Converters.ObjectWithParameterizedConstructorConverter`1.OnTryRead(Utf8JsonReader& reader, Type typeToConvert, JsonSerializerOptions options, ReadStack& state, T& value)
+   at System.Text.Json.Serialization.JsonConverter`1.TryRead(Utf8JsonReader& reader, Type typeToConvert, JsonSerializerOptions options, ReadStack& state, T& value, Boolean& isPopulatedValue)
+   at System.Text.Json.Serialization.JsonConverter`1.ReadCore(Utf8JsonReader& reader, JsonSerializerOptions options, ReadStack& state)
+   --- End of inner exception stack trace ---
+   at System.Text.Json.ThrowHelper.ReThrowWithPath(ReadStack& state, Utf8JsonReader& reader, Exception ex)
+   at System.Text.Json.Serialization.JsonConverter`1.ReadCore(Utf8JsonReader& reader, JsonSerializerOptions options, ReadStack& state)
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo`1.ContinueDeserialize(ReadBufferState& bufferState, JsonReaderState& jsonReaderState, ReadStack& readStack)
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo`1.DeserializeAsync(Stream utf8Json, CancellationToken cancellationToken)
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo`1.DeserializeAsObjectAsync(Stream utf8Json, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Http.HttpRequestJsonExtensions.ReadFromJsonAsync(HttpRequest request, JsonTypeInfo jsonTypeInfo, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Http.HttpRequestJsonExtensions.ReadFromJsonAsync(HttpRequest request, JsonTypeInfo jsonTypeInfo, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.<HandleRequestBodyAndCompileRequestDelegateForJson>g__TryReadBodyAsync|102_0(HttpContext httpContext, Type bodyType, String parameterTypeName, String parameterName, Boolean allowEmptyRequestBody, Boolean throwOnBadRequest, JsonTypeInfo jsonTypeInfo)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.Log.InvalidJsonRequestBody(HttpContext httpContext, String parameterTypeName, String parameterName, Exception exception, Boolean shouldThrow)
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.<HandleRequestBodyAndCompileRequestDelegateForJson>g__TryReadBodyAsync|102_0(HttpContext httpContext, Type bodyType, String parameterTypeName, String parameterName, Boolean allowEmptyRequestBody, Boolean throwOnBadRequest, JsonTypeInfo jsonTypeInfo)
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.<>c__DisplayClass102_2.<<HandleRequestBodyAndCompileRequestDelegateForJson>b__2>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[2026-02-18 22:53:09.418 +05:30] [ERR] [RRLAPTOP] [18] HTTP POST /orders responded 500 in 46.9369 ms
+[2026-02-18 23:04:56.608 +05:30] [INF] [RRLAPTOP] [5] HTTP POST /auth/register responded 409 in 27.4374 ms
+[2026-02-18 23:04:56.707 +05:30] [INF] [RRLAPTOP] [15] HTTP POST /auth/token responded 200 in 39.5372 ms
+[2026-02-18 23:04:56.862 +05:30] [INF] [RRLAPTOP] [5] HTTP POST /auth/register responded 409 in 2.8857 ms
+[2026-02-18 23:04:56.965 +05:30] [INF] [RRLAPTOP] [15] HTTP POST /auth/token responded 200 in 24.7050 ms
+[2026-02-18 23:04:59.883 +05:30] [INF] [RRLAPTOP] [12] HTTP POST /orders responded 201 in 372.0655 ms
+[2026-02-18 23:05:00.294 +05:30] [ERR] [RRLAPTOP] [12] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: Insufficient stock for ProductId 70fbbd04-ed58-438f-bbd0-c8384b895723.
+   at OrderService.Application.Orders.Commands.CreateOrderHandler.Handle(CreateOrderCommand request, CancellationToken ct) in C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\OrderService\OrderService.Application\Orders\Commands\CreateOrder.cs:line 61
+   at OrderService.Application.Common.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\OrderService\OrderService.Application\Common\ValidationBehavior.cs:line 27
+   at Program.<>c.<<<Main>$>b__0_14>d.MoveNext() in C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\OrderService\OrderService.Api\Program.cs:line 453
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.ExecuteTaskResult[T](Task`1 task, HttpContext httpContext)
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.<>c__DisplayClass102_2.<<HandleRequestBodyAndCompileRequestDelegateForJson>b__2>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[2026-02-18 23:05:00.307 +05:30] [INF] [RRLAPTOP] [12] HTTP POST /orders responded 409 in 352.7115 ms
+[2026-02-18 23:05:00.404 +05:30] [INF] [RRLAPTOP] [16] HTTP GET /orders responded 200 in 37.5347 ms
+[2026-02-18 23:05:00.551 +05:30] [INF] [RRLAPTOP] [16] HTTP GET /orders/49973f7f-da19-43e4-88b5-5910531118e3 responded 200 in 61.9051 ms
+[2026-02-18 23:05:00.638 +05:30] [INF] [RRLAPTOP] [12] HTTP GET /orders responded 200 in 29.7860 ms
+[2026-02-18 23:05:00.736 +05:30] [INF] [RRLAPTOP] [9] HTTP PATCH /orders/49973f7f-da19-43e4-88b5-5910531118e3/status responded 200 in 36.3772 ms
+[2026-02-18 23:05:00.827 +05:30] [INF] [RRLAPTOP] [16] HTTP PATCH /orders/49973f7f-da19-43e4-88b5-5910531118e3/status responded 403 in 9.5559 ms
+[2026-02-18 23:05:00.949 +05:30] [INF] [RRLAPTOP] [9] HTTP GET /orders responded 200 in 45.7286 ms
+[2026-02-18 23:05:01.339 +05:30] [INF] [RRLAPTOP] [9] HTTP GET /orders responded 200 in 15.7798 ms
+[2026-02-18 23:05:01.469 +05:30] [INF] [RRLAPTOP] [12] HTTP POST /orders responded 201 in 32.2101 ms
+[2026-02-18 23:06:36.293 +05:30] [INF] [RRLAPTOP] [5] HTTP POST /auth/register responded 409 in 2.4887 ms
+[2026-02-18 23:06:36.374 +05:30] [INF] [RRLAPTOP] [15] HTTP POST /auth/token responded 200 in 26.9437 ms
+[2026-02-18 23:06:36.486 +05:30] [INF] [RRLAPTOP] [15] HTTP POST /auth/register responded 409 in 0.9637 ms
+[2026-02-18 23:06:36.579 +05:30] [INF] [RRLAPTOP] [15] HTTP POST /auth/token responded 200 in 28.6606 ms
+[2026-02-18 23:06:37.827 +05:30] [INF] [RRLAPTOP] [9] HTTP POST /orders responded 201 in 33.2481 ms
+[2026-02-18 23:06:38.068 +05:30] [ERR] [RRLAPTOP] [5] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: Insufficient stock for ProductId 60c42ce7-881e-4c91-91b4-b4f0aac7b341.
+   at OrderService.Application.Orders.Commands.CreateOrderHandler.Handle(CreateOrderCommand request, CancellationToken ct) in C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\OrderService\OrderService.Application\Orders\Commands\CreateOrder.cs:line 61
+   at OrderService.Application.Common.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\OrderService\OrderService.Application\Common\ValidationBehavior.cs:line 27
+   at Program.<>c.<<<Main>$>b__0_14>d.MoveNext() in C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\OrderService\OrderService.Api\Program.cs:line 453
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.ExecuteTaskResult[T](Task`1 task, HttpContext httpContext)
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.<>c__DisplayClass102_2.<<HandleRequestBodyAndCompileRequestDelegateForJson>b__2>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[2026-02-18 23:06:38.070 +05:30] [INF] [RRLAPTOP] [5] HTTP POST /orders responded 409 in 179.4091 ms
+[2026-02-18 23:06:38.193 +05:30] [INF] [RRLAPTOP] [9] HTTP GET /orders responded 200 in 16.0622 ms
+[2026-02-18 23:06:38.272 +05:30] [INF] [RRLAPTOP] [5] HTTP GET /orders/a86c532a-1092-499c-80b1-f2c87b8140ff responded 200 in 5.3706 ms
+[2026-02-18 23:06:38.366 +05:30] [INF] [RRLAPTOP] [9] HTTP GET /orders responded 200 in 32.2825 ms
+[2026-02-18 23:06:38.428 +05:30] [INF] [RRLAPTOP] [12] HTTP PATCH /orders/a86c532a-1092-499c-80b1-f2c87b8140ff/status responded 200 in 5.8021 ms
+[2026-02-18 23:06:38.522 +05:30] [INF] [RRLAPTOP] [9] HTTP PATCH /orders/a86c532a-1092-499c-80b1-f2c87b8140ff/status responded 403 in 2.5881 ms
+[2026-02-18 23:06:38.595 +05:30] [INF] [RRLAPTOP] [12] HTTP GET /orders responded 200 in 10.3242 ms
+[2026-02-18 23:06:38.830 +05:30] [INF] [RRLAPTOP] [5] HTTP GET /orders responded 200 in 11.9404 ms
+[2026-02-18 23:06:38.929 +05:30] [INF] [RRLAPTOP] [9] HTTP POST /orders responded 201 in 18.2389 ms
+[2026-02-18 23:50:50.241 +05:30] [INF] [RRLAPTOP] [19] HTTP POST /auth/register responded 201 in 598.4946 ms
+[2026-02-18 23:50:50.614 +05:30] [INF] [RRLAPTOP] [20] HTTP POST /auth/token responded 200 in 145.2035 ms
+[2026-02-18 23:50:50.736 +05:30] [INF] [RRLAPTOP] [20] HTTP POST /auth/register responded 201 in 35.0052 ms
+[2026-02-18 23:50:50.871 +05:30] [INF] [RRLAPTOP] [20] HTTP POST /auth/token responded 200 in 44.3645 ms
+[2026-02-18 23:50:53.352 +05:30] [INF] [RRLAPTOP] [3] HTTP POST /orders responded 201 in 517.8078 ms
+[2026-02-18 23:50:53.706 +05:30] [ERR] [RRLAPTOP] [20] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: Insufficient stock for ProductId 3c83851d-75f6-4083-878a-44fd143f7d47.
+   at OrderService.Application.Orders.Commands.CreateOrderHandler.Handle(CreateOrderCommand request, CancellationToken ct) in C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\OrderService\OrderService.Application\Orders\Commands\CreateOrder.cs:line 61
+   at OrderService.Application.Common.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\OrderService\OrderService.Application\Common\ValidationBehavior.cs:line 27
+   at Program.<>c.<<<Main>$>b__0_14>d.MoveNext() in C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\OrderService\OrderService.Api\Program.cs:line 453
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.ExecuteTaskResult[T](Task`1 task, HttpContext httpContext)
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.<>c__DisplayClass102_2.<<HandleRequestBodyAndCompileRequestDelegateForJson>b__2>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[2026-02-18 23:50:53.778 +05:30] [INF] [RRLAPTOP] [20] HTTP POST /orders responded 409 in 345.9076 ms
+[2026-02-18 23:50:54.010 +05:30] [INF] [RRLAPTOP] [18] HTTP GET /orders responded 200 in 162.6381 ms
+[2026-02-18 23:50:54.141 +05:30] [INF] [RRLAPTOP] [16] HTTP GET /orders/a77af6d4-6dea-48e7-a9e8-b66c70772994 responded 200 in 39.6331 ms
+[2026-02-18 23:50:54.283 +05:30] [INF] [RRLAPTOP] [18] HTTP GET /orders responded 200 in 55.5606 ms
+[2026-02-18 23:50:54.392 +05:30] [INF] [RRLAPTOP] [18] HTTP PATCH /orders/a77af6d4-6dea-48e7-a9e8-b66c70772994/status responded 200 in 39.1712 ms
+[2026-02-18 23:50:54.485 +05:30] [INF] [RRLAPTOP] [18] HTTP PATCH /orders/a77af6d4-6dea-48e7-a9e8-b66c70772994/status responded 403 in 7.3699 ms
+[2026-02-18 23:50:54.628 +05:30] [INF] [RRLAPTOP] [16] HTTP GET /orders responded 200 in 57.6100 ms
+[2026-02-18 23:50:55.280 +05:30] [INF] [RRLAPTOP] [20] HTTP GET /orders responded 200 in 13.2392 ms
+[2026-02-18 23:50:55.433 +05:30] [INF] [RRLAPTOP] [20] HTTP POST /orders responded 201 in 45.0808 ms

@@ -1,0 +1,185 @@
+[2026-02-19 01:15:31.437 +05:30] [INF] [RRLAPTOP] [1] Now listening on: http://localhost:5001
+[2026-02-19 01:15:31.502 +05:30] [INF] [RRLAPTOP] [1] Now listening on: https://localhost:5006
+[2026-02-19 01:15:31.815 +05:30] [INF] [RRLAPTOP] [1] Application started. Press Ctrl+C to shut down.
+[2026-02-19 01:15:31.815 +05:30] [INF] [RRLAPTOP] [1] Hosting environment: Development
+[2026-02-19 01:15:31.815 +05:30] [INF] [RRLAPTOP] [1] Content root path: C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\InventoryService\InventoryService.Api
+[2026-02-19 01:15:39.663 +05:30] [INF] [RRLAPTOP] [10] HTTP GET /products responded 200 in 1619.2532 ms
+[2026-02-19 01:30:35.862 +05:30] [INF] [RRLAPTOP] [1] Now listening on: http://localhost:5001
+[2026-02-19 01:30:35.951 +05:30] [INF] [RRLAPTOP] [1] Now listening on: https://localhost:5006
+[2026-02-19 01:30:36.455 +05:30] [INF] [RRLAPTOP] [1] Application started. Press Ctrl+C to shut down.
+[2026-02-19 01:30:36.455 +05:30] [INF] [RRLAPTOP] [1] Hosting environment: Development
+[2026-02-19 01:30:36.455 +05:30] [INF] [RRLAPTOP] [1] Content root path: C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\InventoryService\InventoryService.Api
+[2026-02-19 01:30:43.401 +05:30] [INF] [RRLAPTOP] [9] HTTP GET /products responded 200 in 1436.4241 ms
+[2026-02-19 01:30:45.609 +05:30] [INF] [RRLAPTOP] [10] HTTP GET /products responded 200 in 43.8531 ms
+[2026-02-19 01:30:47.643 +05:30] [INF] [RRLAPTOP] [10] HTTP GET /products responded 200 in 24.9422 ms
+[2026-02-19 01:30:49.646 +05:30] [INF] [RRLAPTOP] [10] HTTP GET /products responded 200 in 1.7135 ms
+[2026-02-19 01:30:51.649 +05:30] [INF] [RRLAPTOP] [10] HTTP GET /products responded 200 in 1.3645 ms
+[2026-02-19 01:42:07.163 +05:30] [INF] [RRLAPTOP] [9] HTTP GET /products responded 200 in 94.9344 ms
+[2026-02-19 01:52:43.053 +05:30] [INF] [RRLAPTOP] [1] Now listening on: http://localhost:5001
+[2026-02-19 01:52:43.198 +05:30] [INF] [RRLAPTOP] [1] Now listening on: https://localhost:5006
+[2026-02-19 01:52:43.609 +05:30] [INF] [RRLAPTOP] [1] Application started. Press Ctrl+C to shut down.
+[2026-02-19 01:52:43.609 +05:30] [INF] [RRLAPTOP] [1] Hosting environment: Development
+[2026-02-19 01:52:43.610 +05:30] [INF] [RRLAPTOP] [1] Content root path: C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\InventoryService\InventoryService.Api
+[2026-02-19 01:52:46.720 +05:30] [INF] [RRLAPTOP] [11] HTTP GET /products responded 200 in 241.6872 ms
+[2026-02-19 01:53:15.705 +05:30] [INF] [RRLAPTOP] [14] HTTP GET /products responded 200 in 98.6419 ms
+[2026-02-19 02:01:01.502 +05:30] [INF] [RRLAPTOP] [6] HTTP POST /products/f0acb425-2b10-4330-9ae0-0897c390ae21/adjust-quantity responded 200 in 212.5470 ms
+[2026-02-19 02:01:23.562 +05:30] [INF] [RRLAPTOP] [6] HTTP GET /products/f0acb425-2b10-4330-9ae0-0897c390ae21 responded 200 in 12.2617 ms
+[2026-02-19 02:07:06.716 +05:30] [INF] [RRLAPTOP] [8] HTTP GET /products responded 200 in 28.2111 ms
+[2026-02-19 02:07:24.630 +05:30] [INF] [RRLAPTOP] [3] HTTP GET /products/299a0f78-4ee2-4d14-9e7d-16bfa76d318b responded 200 in 2.9433 ms
+[2026-02-19 02:07:24.756 +05:30] [INF] [RRLAPTOP] [17] HTTP POST /products/299a0f78-4ee2-4d14-9e7d-16bfa76d318b/adjust-quantity responded 200 in 13.3560 ms
+[2026-02-19 02:08:32.212 +05:30] [INF] [RRLAPTOP] [16] HTTP GET /products responded 200 in 12.2873 ms
+[2026-02-19 02:08:50.452 +05:30] [INF] [RRLAPTOP] [18] HTTP GET /products/299a0f78-4ee2-4d14-9e7d-16bfa76d318b responded 200 in 1.6753 ms
+[2026-02-19 02:09:15.140 +05:30] [INF] [RRLAPTOP] [20] HTTP POST /products/f0acb425-2b10-4330-9ae0-0897c390ae21/adjust-quantity responded 200 in 15.6223 ms
+[2026-02-19 02:09:50.071 +05:30] [INF] [RRLAPTOP] [11] HTTP GET /products/299a0f78-4ee2-4d14-9e7d-16bfa76d318b responded 200 in 3.5531 ms
+[2026-02-19 02:10:28.506 +05:30] [INF] [RRLAPTOP] [25] HTTP POST /products/299a0f78-4ee2-4d14-9e7d-16bfa76d318b/adjust-quantity responded 200 in 6.9724 ms
+[2026-02-19 02:11:09.628 +05:30] [INF] [RRLAPTOP] [28] HTTP POST /products/299a0f78-4ee2-4d14-9e7d-16bfa76d318b/adjust-quantity responded 200 in 6.3874 ms
+[2026-02-19 02:14:17.805 +05:30] [INF] [RRLAPTOP] [31] HTTP GET /products/low-stock responded 200 in 53.2067 ms
+[2026-02-19 02:14:28.095 +05:30] [INF] [RRLAPTOP] [35] HTTP GET /products/low-stock responded 200 in 4.0693 ms
+[2026-02-19 02:14:36.458 +05:30] [INF] [RRLAPTOP] [31] HTTP GET /products/low-stock responded 200 in 5.2128 ms
+[2026-02-19 02:15:27.513 +05:30] [INF] [RRLAPTOP] [39] HTTP GET /products/eabf1144-022e-4976-84d8-1c7fcf114221 responded 200 in 5.9954 ms
+[2026-02-19 02:15:40.201 +05:30] [INF] [RRLAPTOP] [39] HTTP GET /products/eabf1144-022e-4976-84d8-1c7fcf114221 responded 200 in 1.2183 ms
+[2026-02-19 02:15:40.211 +05:30] [INF] [RRLAPTOP] [42] HTTP POST /products/eabf1144-022e-4976-84d8-1c7fcf114221/adjust-quantity responded 200 in 3.8790 ms
+[2026-02-19 02:16:01.025 +05:30] [INF] [RRLAPTOP] [43] HTTP GET /products/eabf1144-022e-4976-84d8-1c7fcf114221 responded 200 in 14.7317 ms
+[2026-02-19 03:59:12.588 +05:30] [INF] [RRLAPTOP] [1] Now listening on: http://localhost:5001
+[2026-02-19 03:59:12.700 +05:30] [INF] [RRLAPTOP] [1] Now listening on: https://localhost:5006
+[2026-02-19 03:59:13.114 +05:30] [INF] [RRLAPTOP] [1] Application started. Press Ctrl+C to shut down.
+[2026-02-19 03:59:13.114 +05:30] [INF] [RRLAPTOP] [1] Hosting environment: Development
+[2026-02-19 03:59:13.114 +05:30] [INF] [RRLAPTOP] [1] Content root path: C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\InventoryService\InventoryService.Api
+[2026-02-19 03:59:16.406 +05:30] [INF] [RRLAPTOP] [11] HTTP GET /products responded 200 in 254.2056 ms
+[2026-02-19 04:00:19.850 +05:30] [INF] [RRLAPTOP] [17] HTTP POST /products responded 201 in 189.4307 ms
+[2026-02-19 04:00:19.934 +05:30] [INF] [RRLAPTOP] [18] HTTP POST /products responded 201 in 4.5472 ms
+[2026-02-19 04:00:20.032 +05:30] [INF] [RRLAPTOP] [17] HTTP POST /products responded 201 in 8.6130 ms
+[2026-02-19 04:00:20.110 +05:30] [INF] [RRLAPTOP] [16] HTTP GET /products responded 200 in 7.3795 ms
+[2026-02-19 04:00:20.238 +05:30] [INF] [RRLAPTOP] [16] HTTP GET /products/search responded 200 in 58.8990 ms
+[2026-02-19 04:00:20.348 +05:30] [INF] [RRLAPTOP] [17] HTTP GET /products/low-stock responded 200 in 24.2550 ms
+[2026-02-19 04:00:20.528 +05:30] [INF] [RRLAPTOP] [17] HTTP POST /products/2c556b04-ccd9-4b46-ad68-5636b4e3b5b6/adjust-quantity responded 200 in 80.7883 ms
+[2026-02-19 04:00:20.796 +05:30] [ERR] [RRLAPTOP] [18] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: Quantity cannot fall below zero.
+   at InventoryService.Domain.Entities.Product.AdjustQuantity(Int32 AdjustedStockQuantityChange) in C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\InventoryService\InventoryService.Domain\Entities\Product.cs:line 62
+   at InventoryService.Application.Products.Commands.AdjustQuantityHandler.Handle(AdjustQuantityCommand request, CancellationToken ct) in C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\InventoryService\InventoryService.Application\Products\Commands\AdjustOnHand.cs:line 28
+   at InventoryService.Application.Common.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\InventoryService\InventoryService.Application\Common\ValidationBehavior.cs:line 28
+   at Program.<>c.<<<Main>$>b__0_14>d.MoveNext() in C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\InventoryService\InventoryService.Api\Program.cs:line 141
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.ExecuteTaskResult[T](Task`1 task, HttpContext httpContext)
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.<>c__DisplayClass102_2.<<HandleRequestBodyAndCompileRequestDelegateForJson>b__2>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[2026-02-19 04:00:20.865 +05:30] [INF] [RRLAPTOP] [18] HTTP POST /products/488e5365-fd3f-4995-81f2-8c9f4fdf3493/adjust-quantity responded 409 in 246.9914 ms
+[2026-02-19 04:00:21.238 +05:30] [INF] [RRLAPTOP] [11] HTTP GET /products/0ae44609-1c49-4d40-b9f8-0b2f9a72f608 responded 200 in 4.9770 ms
+[2026-02-19 04:00:21.250 +05:30] [INF] [RRLAPTOP] [18] HTTP GET /products/2c556b04-ccd9-4b46-ad68-5636b4e3b5b6 responded 200 in 2.4658 ms
+[2026-02-19 04:00:21.310 +05:30] [INF] [RRLAPTOP] [18] HTTP POST /products/0ae44609-1c49-4d40-b9f8-0b2f9a72f608/adjust-quantity responded 200 in 14.4055 ms
+[2026-02-19 04:00:21.313 +05:30] [INF] [RRLAPTOP] [17] HTTP POST /products/2c556b04-ccd9-4b46-ad68-5636b4e3b5b6/adjust-quantity responded 200 in 3.0104 ms
+[2026-02-19 04:00:21.390 +05:30] [INF] [RRLAPTOP] [11] HTTP GET /products/488e5365-fd3f-4995-81f2-8c9f4fdf3493 responded 200 in 2.0267 ms
+[2026-02-19 04:00:22.769 +05:30] [INF] [RRLAPTOP] [18] HTTP GET /products responded 200 in 1.9174 ms
+[2026-02-19 04:00:23.024 +05:30] [INF] [RRLAPTOP] [18] HTTP GET /products/0ae44609-1c49-4d40-b9f8-0b2f9a72f608 responded 200 in 1.4904 ms
+[2026-02-19 04:00:23.032 +05:30] [INF] [RRLAPTOP] [18] HTTP POST /products/0ae44609-1c49-4d40-b9f8-0b2f9a72f608/adjust-quantity responded 200 in 3.7699 ms
+[2026-02-19 17:36:25.987 +05:30] [INF] [RRLAPTOP] [1] Now listening on: http://localhost:5001
+[2026-02-19 17:36:26.069 +05:30] [INF] [RRLAPTOP] [1] Now listening on: https://localhost:5006
+[2026-02-19 17:36:26.345 +05:30] [INF] [RRLAPTOP] [1] Application started. Press Ctrl+C to shut down.
+[2026-02-19 17:36:26.345 +05:30] [INF] [RRLAPTOP] [1] Hosting environment: Development
+[2026-02-19 17:36:26.345 +05:30] [INF] [RRLAPTOP] [1] Content root path: C:\Users\ramdo\source\repos\WarehouseSystem\src\InventoryService\InventoryService.Api
+[2026-02-19 17:36:27.338 +05:30] [INF] [RRLAPTOP] [10] HTTP GET /products responded 200 in 250.1672 ms
+[2026-02-19 17:39:06.454 +05:30] [INF] [RRLAPTOP] [18] HTTP GET /health responded 200 in 20.6277 ms
+[2026-02-19 17:39:53.815 +05:30] [INF] [RRLAPTOP] [19] HTTP POST /products responded 201 in 339.4319 ms
+[2026-02-19 17:39:53.941 +05:30] [INF] [RRLAPTOP] [23] HTTP POST /products responded 201 in 8.3700 ms
+[2026-02-19 17:39:54.021 +05:30] [INF] [RRLAPTOP] [23] HTTP POST /products responded 201 in 7.7149 ms
+[2026-02-19 17:39:54.095 +05:30] [INF] [RRLAPTOP] [21] HTTP GET /products responded 200 in 22.4133 ms
+[2026-02-19 17:39:54.253 +05:30] [INF] [RRLAPTOP] [21] HTTP GET /products/search responded 200 in 91.8323 ms
+[2026-02-19 17:39:54.370 +05:30] [INF] [RRLAPTOP] [23] HTTP GET /products/low-stock responded 200 in 44.1789 ms
+[2026-02-19 17:39:54.572 +05:30] [INF] [RRLAPTOP] [21] HTTP POST /products/93fc9390-830a-44ae-aba3-e58c2a357007/adjust-quantity responded 200 in 120.3750 ms
+[2026-02-19 17:39:54.888 +05:30] [ERR] [RRLAPTOP] [19] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: Quantity cannot fall below zero.
+   at InventoryService.Domain.Entities.Product.AdjustQuantity(Int32 AdjustedStockQuantityChange) in C:\Users\ramdo\source\repos\WarehouseSystem\src\InventoryService\InventoryService.Domain\Entities\Product.cs:line 62
+   at InventoryService.Application.Products.Commands.AdjustQuantityHandler.Handle(AdjustQuantityCommand request, CancellationToken ct) in C:\Users\ramdo\source\repos\WarehouseSystem\src\InventoryService\InventoryService.Application\Products\Commands\AdjustOnHand.cs:line 28
+   at InventoryService.Application.Common.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\ramdo\source\repos\WarehouseSystem\src\InventoryService\InventoryService.Application\Common\ValidationBehavior.cs:line 28
+   at Program.<>c.<<<Main>$>b__0_14>d.MoveNext() in C:\Users\ramdo\source\repos\WarehouseSystem\src\InventoryService\InventoryService.Api\Program.cs:line 141
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.ExecuteTaskResult[T](Task`1 task, HttpContext httpContext)
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.<>c__DisplayClass102_2.<<HandleRequestBodyAndCompileRequestDelegateForJson>b__2>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[2026-02-19 17:39:54.978 +05:30] [INF] [RRLAPTOP] [19] HTTP POST /products/3a7bba49-2fa2-43f1-ab95-012f0dec6409/adjust-quantity responded 409 in 341.5235 ms
+[2026-02-19 17:49:05.376 +05:30] [INF] [RRLAPTOP] [1] Now listening on: http://localhost:5001
+[2026-02-19 17:49:05.438 +05:30] [INF] [RRLAPTOP] [1] Now listening on: https://localhost:5006
+[2026-02-19 17:49:05.705 +05:30] [INF] [RRLAPTOP] [1] Application started. Press Ctrl+C to shut down.
+[2026-02-19 17:49:05.705 +05:30] [INF] [RRLAPTOP] [1] Hosting environment: Development
+[2026-02-19 17:49:05.706 +05:30] [INF] [RRLAPTOP] [1] Content root path: C:\Users\ramdo\source\repos\WarehouseSystem\src\InventoryService\InventoryService.Api
+[2026-02-19 17:49:05.990 +05:30] [INF] [RRLAPTOP] [11] HTTP GET /products responded 200 in 216.3521 ms
+[2026-02-19 17:52:07.129 +05:30] [INF] [RRLAPTOP] [21] HTTP GET /health responded 200 in 13.9467 ms
+[2026-02-19 17:52:54.208 +05:30] [INF] [RRLAPTOP] [22] HTTP GET /health responded 200 in 0.3109 ms
+[2026-02-19 17:53:01.785 +05:30] [INF] [RRLAPTOP] [24] HTTP GET /health responded 200 in 0.4215 ms
+[2026-02-19 17:53:21.642 +05:30] [INF] [RRLAPTOP] [22] HTTP POST /products responded 201 in 250.4796 ms
+[2026-02-19 17:53:21.773 +05:30] [INF] [RRLAPTOP] [22] HTTP POST /products responded 201 in 9.2441 ms
+[2026-02-19 17:53:21.850 +05:30] [INF] [RRLAPTOP] [22] HTTP POST /products responded 201 in 9.3295 ms
+[2026-02-19 17:53:21.943 +05:30] [INF] [RRLAPTOP] [22] HTTP GET /products responded 200 in 11.7781 ms
+[2026-02-19 17:53:22.077 +05:30] [INF] [RRLAPTOP] [24] HTTP GET /products/search responded 200 in 62.3616 ms
+[2026-02-19 17:53:22.169 +05:30] [INF] [RRLAPTOP] [24] HTTP GET /products/low-stock responded 200 in 39.1706 ms
+[2026-02-19 17:53:22.336 +05:30] [INF] [RRLAPTOP] [23] HTTP POST /products/4dcb7e06-ae84-4a62-88be-b2accc2b971c/adjust-quantity responded 200 in 108.4018 ms
+[2026-02-19 17:53:22.629 +05:30] [ERR] [RRLAPTOP] [22] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: Quantity cannot fall below zero.
+   at InventoryService.Domain.Entities.Product.AdjustQuantity(Int32 AdjustedStockQuantityChange) in C:\Users\ramdo\source\repos\WarehouseSystem\src\InventoryService\InventoryService.Domain\Entities\Product.cs:line 62
+   at InventoryService.Application.Products.Commands.AdjustQuantityHandler.Handle(AdjustQuantityCommand request, CancellationToken ct) in C:\Users\ramdo\source\repos\WarehouseSystem\src\InventoryService\InventoryService.Application\Products\Commands\AdjustOnHand.cs:line 28
+   at InventoryService.Application.Common.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\ramdo\source\repos\WarehouseSystem\src\InventoryService\InventoryService.Application\Common\ValidationBehavior.cs:line 28
+   at Program.<>c.<<<Main>$>b__0_14>d.MoveNext() in C:\Users\ramdo\source\repos\WarehouseSystem\src\InventoryService\InventoryService.Api\Program.cs:line 141
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.ExecuteTaskResult[T](Task`1 task, HttpContext httpContext)
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.<>c__DisplayClass102_2.<<HandleRequestBodyAndCompileRequestDelegateForJson>b__2>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[2026-02-19 17:53:22.703 +05:30] [INF] [RRLAPTOP] [22] HTTP POST /products/5d002e68-ce6a-475b-bd50-ce0e3b76d22f/adjust-quantity responded 409 in 307.7830 ms
+[2026-02-19 17:57:50.232 +05:30] [INF] [RRLAPTOP] [10] HTTP GET /health responded 200 in 14.4824 ms
+[2026-02-19 17:57:59.325 +05:30] [INF] [RRLAPTOP] [7] HTTP POST /products responded 201 in 54.8437 ms
+[2026-02-19 17:57:59.441 +05:30] [INF] [RRLAPTOP] [24] HTTP POST /products responded 201 in 3.1384 ms
+[2026-02-19 17:57:59.537 +05:30] [INF] [RRLAPTOP] [7] HTTP POST /products responded 201 in 2.6236 ms
+[2026-02-19 17:57:59.744 +05:30] [INF] [RRLAPTOP] [24] HTTP GET /products responded 200 in 92.2447 ms
+[2026-02-19 17:57:59.835 +05:30] [INF] [RRLAPTOP] [24] HTTP GET /products/search responded 200 in 15.8974 ms
+[2026-02-19 17:57:59.936 +05:30] [INF] [RRLAPTOP] [24] HTTP GET /products/low-stock responded 200 in 8.1921 ms
+[2026-02-19 17:58:00.030 +05:30] [INF] [RRLAPTOP] [10] HTTP POST /products/a2adca21-1a91-42e3-bcb5-8fc479be6df4/adjust-quantity responded 200 in 8.5404 ms
+[2026-02-19 17:58:00.296 +05:30] [ERR] [RRLAPTOP] [11] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: Quantity cannot fall below zero.
+   at InventoryService.Domain.Entities.Product.AdjustQuantity(Int32 AdjustedStockQuantityChange) in C:\Users\ramdo\source\repos\WarehouseSystem\src\InventoryService\InventoryService.Domain\Entities\Product.cs:line 62
+   at InventoryService.Application.Products.Commands.AdjustQuantityHandler.Handle(AdjustQuantityCommand request, CancellationToken ct) in C:\Users\ramdo\source\repos\WarehouseSystem\src\InventoryService\InventoryService.Application\Products\Commands\AdjustOnHand.cs:line 28
+   at InventoryService.Application.Common.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\ramdo\source\repos\WarehouseSystem\src\InventoryService\InventoryService.Application\Common\ValidationBehavior.cs:line 28
+   at Program.<>c.<<<Main>$>b__0_14>d.MoveNext() in C:\Users\ramdo\source\repos\WarehouseSystem\src\InventoryService\InventoryService.Api\Program.cs:line 141
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.ExecuteTaskResult[T](Task`1 task, HttpContext httpContext)
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.<>c__DisplayClass102_2.<<HandleRequestBodyAndCompileRequestDelegateForJson>b__2>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[2026-02-19 17:58:00.310 +05:30] [INF] [RRLAPTOP] [11] HTTP POST /products/dca4bd6b-8f6e-4c2a-8e1e-73d168a19692/adjust-quantity responded 409 in 215.0351 ms
+[2026-02-19 17:59:02.178 +05:30] [INF] [RRLAPTOP] [9] HTTP GET /products/57e3860a-0145-4402-9edb-8f5822e9a7cf responded 200 in 13.8928 ms
+[2026-02-19 17:59:02.194 +05:30] [INF] [RRLAPTOP] [26] HTTP GET /products/a2adca21-1a91-42e3-bcb5-8fc479be6df4 responded 200 in 2.3346 ms
+[2026-02-19 17:59:02.278 +05:30] [INF] [RRLAPTOP] [27] HTTP POST /products/57e3860a-0145-4402-9edb-8f5822e9a7cf/adjust-quantity responded 200 in 20.5218 ms
+[2026-02-19 17:59:02.278 +05:30] [INF] [RRLAPTOP] [9] HTTP POST /products/a2adca21-1a91-42e3-bcb5-8fc479be6df4/adjust-quantity responded 200 in 7.9772 ms
+[2026-02-19 17:59:02.410 +05:30] [INF] [RRLAPTOP] [9] HTTP GET /products/dca4bd6b-8f6e-4c2a-8e1e-73d168a19692 responded 200 in 1.6563 ms
+[2026-02-19 18:22:47.545 +05:30] [INF] [RRLAPTOP] [1] Now listening on: http://localhost:5001
+[2026-02-19 18:22:47.601 +05:30] [INF] [RRLAPTOP] [1] Now listening on: https://localhost:5006
+[2026-02-19 18:22:47.784 +05:30] [INF] [RRLAPTOP] [1] Application started. Press Ctrl+C to shut down.
+[2026-02-19 18:22:47.784 +05:30] [INF] [RRLAPTOP] [1] Hosting environment: Development
+[2026-02-19 18:22:47.785 +05:30] [INF] [RRLAPTOP] [1] Content root path: C:\Users\ramdo\source\repos\WarehouseSystem\src\InventoryService\InventoryService.Api
+[2026-02-19 18:22:48.633 +05:30] [INF] [RRLAPTOP] [10] HTTP GET /products responded 200 in 187.5354 ms
+[2026-02-19 18:23:28.871 +05:30] [INF] [RRLAPTOP] [15] HTTP GET /health responded 200 in 25.2200 ms
+[2026-02-19 18:23:40.917 +05:30] [INF] [RRLAPTOP] [19] HTTP POST /products responded 201 in 250.5753 ms
+[2026-02-19 18:23:41.003 +05:30] [INF] [RRLAPTOP] [10] HTTP POST /products responded 201 in 7.0903 ms
+[2026-02-19 18:23:41.097 +05:30] [INF] [RRLAPTOP] [19] HTTP POST /products responded 201 in 8.9382 ms
+[2026-02-19 18:23:41.199 +05:30] [INF] [RRLAPTOP] [10] HTTP GET /products responded 200 in 16.7226 ms
+[2026-02-19 18:23:41.366 +05:30] [INF] [RRLAPTOP] [19] HTTP GET /products/search responded 200 in 85.7383 ms
+[2026-02-19 18:23:41.478 +05:30] [INF] [RRLAPTOP] [18] HTTP GET /products/low-stock responded 200 in 38.5626 ms
+[2026-02-19 18:23:41.670 +05:30] [INF] [RRLAPTOP] [19] HTTP POST /products/c2999f41-5876-404c-847f-cbecdb049bb0/adjust-quantity responded 200 in 107.3235 ms
+[2026-02-19 18:23:41.972 +05:30] [ERR] [RRLAPTOP] [19] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: Quantity cannot fall below zero.
+   at InventoryService.Domain.Entities.Product.AdjustQuantity(Int32 AdjustedStockQuantityChange) in C:\Users\ramdo\source\repos\WarehouseSystem\src\InventoryService\InventoryService.Domain\Entities\Product.cs:line 62
+   at InventoryService.Application.Products.Commands.AdjustQuantityHandler.Handle(AdjustQuantityCommand request, CancellationToken ct) in C:\Users\ramdo\source\repos\WarehouseSystem\src\InventoryService\InventoryService.Application\Products\Commands\AdjustOnHand.cs:line 28
+   at InventoryService.Application.Common.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\ramdo\source\repos\WarehouseSystem\src\InventoryService\InventoryService.Application\Common\ValidationBehavior.cs:line 28
+   at Program.<>c.<<<Main>$>b__0_14>d.MoveNext() in C:\Users\ramdo\source\repos\WarehouseSystem\src\InventoryService\InventoryService.Api\Program.cs:line 141
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.ExecuteTaskResult[T](Task`1 task, HttpContext httpContext)
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.<>c__DisplayClass102_2.<<HandleRequestBodyAndCompileRequestDelegateForJson>b__2>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[2026-02-19 18:23:42.050 +05:30] [INF] [RRLAPTOP] [19] HTTP POST /products/a7eb4a60-0ac7-4440-9401-f7a68dac83a1/adjust-quantity responded 409 in 287.7172 ms
+[2026-02-19 18:23:58.969 +05:30] [INF] [RRLAPTOP] [19] HTTP GET /products/000ca114-7557-4353-941a-a6fe4c7d8c16 responded 200 in 6.7770 ms
+[2026-02-19 18:23:58.982 +05:30] [INF] [RRLAPTOP] [19] HTTP GET /products/c2999f41-5876-404c-847f-cbecdb049bb0 responded 200 in 2.8707 ms
+[2026-02-19 18:23:59.118 +05:30] [INF] [RRLAPTOP] [20] HTTP POST /products/000ca114-7557-4353-941a-a6fe4c7d8c16/adjust-quantity responded 200 in 15.8613 ms
+[2026-02-19 18:23:59.118 +05:30] [INF] [RRLAPTOP] [18] HTTP POST /products/c2999f41-5876-404c-847f-cbecdb049bb0/adjust-quantity responded 200 in 2.6280 ms
+[2026-02-19 18:23:59.205 +05:30] [INF] [RRLAPTOP] [20] HTTP GET /products/a7eb4a60-0ac7-4440-9401-f7a68dac83a1 responded 200 in 2.7583 ms

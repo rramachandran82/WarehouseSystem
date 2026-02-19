@@ -1,0 +1,36 @@
+[2026-02-19 01:15:31.006 +05:30] [INF] [] [] Loading proxy data from config.
+[2026-02-19 01:15:31.771 +05:30] [INF] [] [] Now listening on: http://localhost:5000
+[2026-02-19 01:15:31.777 +05:30] [INF] [] [] Now listening on: https://localhost:5005
+[2026-02-19 01:15:32.123 +05:30] [INF] [] [] Application started. Press Ctrl+C to shut down.
+[2026-02-19 01:15:32.125 +05:30] [INF] [] [] Hosting environment: Development
+[2026-02-19 01:15:32.126 +05:30] [INF] [] [] Content root path: C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\ApiGateway
+[2026-02-19 01:30:35.408 +05:30] [INF] [] [] Loading proxy data from config.
+[2026-02-19 01:30:36.364 +05:30] [INF] [] [] Now listening on: http://localhost:5000
+[2026-02-19 01:30:36.368 +05:30] [INF] [] [] Now listening on: https://localhost:5005
+[2026-02-19 01:30:36.546 +05:30] [INF] [] [] Application started. Press Ctrl+C to shut down.
+[2026-02-19 01:30:36.549 +05:30] [INF] [] [] Hosting environment: Development
+[2026-02-19 01:30:36.552 +05:30] [INF] [] [] Content root path: C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\ApiGateway
+[2026-02-19 01:52:39.505 +05:30] [INF] [] [] Loading proxy data from config.
+[2026-02-19 01:52:40.781 +05:30] [INF] [] [] Now listening on: http://localhost:5000
+[2026-02-19 01:52:40.789 +05:30] [INF] [] [] Now listening on: https://localhost:5005
+[2026-02-19 01:52:41.242 +05:30] [INF] [] [] Application started. Press Ctrl+C to shut down.
+[2026-02-19 01:52:41.248 +05:30] [INF] [] [] Hosting environment: Development
+[2026-02-19 01:52:41.263 +05:30] [INF] [] [] Content root path: C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\ApiGateway
+[2026-02-19 03:59:09.809 +05:30] [INF] [] [] Loading proxy data from config.
+[2026-02-19 03:59:10.680 +05:30] [INF] [] [] Now listening on: http://localhost:5000
+[2026-02-19 03:59:10.684 +05:30] [INF] [] [] Now listening on: https://localhost:5005
+[2026-02-19 03:59:10.845 +05:30] [INF] [] [] Application started. Press Ctrl+C to shut down.
+[2026-02-19 03:59:10.850 +05:30] [INF] [] [] Hosting environment: Development
+[2026-02-19 03:59:10.858 +05:30] [INF] [] [] Content root path: C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\ApiGateway
+[2026-02-19 04:00:22.743 +05:30] [INF] [] [] Proxying to http://localhost:5001/products?page=1&pageSize=20 HTTP/2 RequestVersionOrLower 
+[2026-02-19 04:00:22.780 +05:30] [INF] [] [] Received HTTP/1.1 response 200.
+[2026-02-19 04:00:22.889 +05:30] [INF] [] [] Proxying to http://localhost:5002/orders?page=1&pageSize=20 HTTP/2 RequestVersionOrLower 
+[2026-02-19 04:00:22.909 +05:30] [INF] [] [] Received HTTP/1.1 response 200.
+[2026-02-19 04:00:22.985 +05:30] [INF] [] [] Proxying to http://localhost:5002/orders HTTP/2 RequestVersionOrLower 
+[2026-02-19 04:00:23.028 +05:30] [INF] [] [] Received HTTP/1.1 response 201.
+[2026-02-19 17:36:22.424 +05:30] [INF] [] [] Loading proxy data from config.
+[2026-02-19 17:36:24.630 +05:30] [INF] [] [] Now listening on: http://localhost:5000
+[2026-02-19 17:36:24.636 +05:30] [INF] [] [] Now listening on: https://localhost:5005
+[2026-02-19 17:36:24.867 +05:30] [INF] [] [] Application started. Press Ctrl+C to shut down.
+[2026-02-19 17:36:24.870 +05:30] [INF] [] [] Hosting environment: Development
+[2026-02-19 17:36:24.874 +05:30] [INF] [] [] Content root path: C:\Users\ramdo\source\repos\WarehouseSystem\src\ApiGateway

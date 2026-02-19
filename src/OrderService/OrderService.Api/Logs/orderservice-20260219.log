@@ -1,0 +1,141 @@
+[2026-02-19 01:30:43.487 +05:30] [WRN] [RRLAPTOP] [10] OrderService seed: Inventory returned 0 products (attempt 1/5).
+[2026-02-19 01:30:45.610 +05:30] [WRN] [RRLAPTOP] [10] OrderService seed: Inventory returned 0 products (attempt 2/5).
+[2026-02-19 01:30:47.644 +05:30] [WRN] [RRLAPTOP] [9] OrderService seed: Inventory returned 0 products (attempt 3/5).
+[2026-02-19 01:30:49.647 +05:30] [WRN] [RRLAPTOP] [5] OrderService seed: Inventory returned 0 products (attempt 4/5).
+[2026-02-19 01:30:51.650 +05:30] [WRN] [RRLAPTOP] [5] OrderService seed: Inventory returned 0 products (attempt 5/5).
+[2026-02-19 01:30:51.651 +05:30] [WRN] [RRLAPTOP] [5] OrderService seed skipped: Inventory not ready after 5 attempts.
+[2026-02-19 01:31:55.203 +05:30] [INF] [RRLAPTOP] [17] HTTP POST /auth/register responded 201 in 938.8288 ms
+[2026-02-19 01:32:16.053 +05:30] [INF] [RRLAPTOP] [17] HTTP POST /auth/token responded 200 in 127.2152 ms
+[2026-02-19 01:32:53.924 +05:30] [INF] [RRLAPTOP] [9] HTTP GET /orders responded 200 in 260.4961 ms
+[2026-02-19 01:52:46.843 +05:30] [INF] [RRLAPTOP] [5] OrderService seed: loaded 9 product ids from Inventory on attempt 1/5.
+[2026-02-19 01:54:36.404 +05:30] [INF] [RRLAPTOP] [3] HTTP POST /auth/register responded 201 in 995.1627 ms
+[2026-02-19 01:55:03.184 +05:30] [INF] [RRLAPTOP] [13] HTTP POST /auth/token responded 200 in 122.4195 ms
+[2026-02-19 01:55:37.030 +05:30] [INF] [RRLAPTOP] [7] HTTP GET /orders responded 200 in 263.2187 ms
+[2026-02-19 01:56:34.690 +05:30] [INF] [RRLAPTOP] [21] HTTP GET /orders/f0acb425-2b10-4330-9ae0-0897c390ae21 responded 404 in 31.3451 ms
+[2026-02-19 01:57:27.711 +05:30] [INF] [RRLAPTOP] [24] HTTP GET /orders/a61d9be3-c9c4-4ac9-9f50-71afc1db77c0 responded 200 in 35.2730 ms
+[2026-02-19 02:02:49.683 +05:30] [INF] [RRLAPTOP] [12] HTTP POST /orders responded 403 in 65.2139 ms
+[2026-02-19 02:04:05.595 +05:30] [INF] [RRLAPTOP] [21] HTTP POST /auth/register responded 201 in 67.5845 ms
+[2026-02-19 02:04:36.483 +05:30] [INF] [RRLAPTOP] [12] HTTP POST /auth/token responded 200 in 76.7597 ms
+[2026-02-19 02:05:46.342 +05:30] [INF] [RRLAPTOP] [14] HTTP GET /orders responded 200 in 117.4122 ms
+[2026-02-19 02:07:24.722 +05:30] [INF] [RRLAPTOP] [23] HTTP POST /orders responded 201 in 327.9915 ms
+[2026-02-19 02:08:03.082 +05:30] [INF] [RRLAPTOP] [22] HTTP GET /orders responded 200 in 37.4440 ms
+[2026-02-19 02:15:27.723 +05:30] [ERR] [RRLAPTOP] [29] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: Insufficient stock for ProductId eabf1144-022e-4976-84d8-1c7fcf114221.
+   at OrderService.Application.Orders.Commands.CreateOrderHandler.Handle(CreateOrderCommand request, CancellationToken ct) in C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\OrderService\OrderService.Application\Orders\Commands\CreateOrder.cs:line 62
+   at OrderService.Application.Common.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\OrderService\OrderService.Application\Common\ValidationBehavior.cs:line 27
+   at Program.<>c.<<<Main>$>b__0_15>d.MoveNext() in C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\OrderService\OrderService.Api\Program.cs:line 469
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.ExecuteTaskResult[T](Task`1 task, HttpContext httpContext)
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.<>c__DisplayClass102_2.<<HandleRequestBodyAndCompileRequestDelegateForJson>b__2>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[2026-02-19 02:15:27.845 +05:30] [INF] [RRLAPTOP] [29] HTTP POST /orders responded 409 in 386.2271 ms
+[2026-02-19 02:15:40.204 +05:30] [INF] [RRLAPTOP] [28] HTTP POST /orders responded 201 in 13.6844 ms
+[2026-02-19 02:18:10.629 +05:30] [ERR] [RRLAPTOP] [30] An unhandled exception has occurred while executing the request.
+Microsoft.AspNetCore.Http.BadHttpRequestException: Failed to bind parameter "Nullable<OrderStatus> status" from "Electronics".
+   at lambda_method127(Closure, Object, HttpContext)
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[2026-02-19 02:18:10.634 +05:30] [ERR] [RRLAPTOP] [30] HTTP GET /orders responded 500 in 11.4074 ms
+[2026-02-19 02:19:30.381 +05:30] [ERR] [RRLAPTOP] [33] An unhandled exception has occurred while executing the request.
+Microsoft.AspNetCore.Http.BadHttpRequestException: Failed to bind parameter "Nullable<OrderStatus> status" from "Furniture".
+   at lambda_method127(Closure, Object, HttpContext)
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[2026-02-19 02:19:30.382 +05:30] [ERR] [RRLAPTOP] [33] HTTP GET /orders responded 500 in 7.1649 ms
+[2026-02-19 02:23:20.190 +05:30] [INF] [RRLAPTOP] [35] HTTP GET /orders responded 200 in 71.1759 ms
+[2026-02-19 02:24:59.227 +05:30] [INF] [RRLAPTOP] [24] HTTP GET /orders/938ee514-42c6-4275-9bdf-08022b034984 responded 200 in 18.3403 ms
+[2026-02-19 03:59:16.566 +05:30] [INF] [RRLAPTOP] [9] OrderService seed: loaded 9 product ids from Inventory on attempt 1/5.
+[2026-02-19 04:00:19.032 +05:30] [INF] [RRLAPTOP] [14] HTTP POST /auth/register responded 201 in 1080.5668 ms
+[2026-02-19 04:00:19.280 +05:30] [INF] [RRLAPTOP] [14] HTTP POST /auth/token responded 200 in 124.6058 ms
+[2026-02-19 04:00:19.393 +05:30] [INF] [RRLAPTOP] [18] HTTP POST /auth/register responded 201 in 32.6811 ms
+[2026-02-19 04:00:19.518 +05:30] [INF] [RRLAPTOP] [18] HTTP POST /auth/token responded 200 in 30.8318 ms
+[2026-02-19 04:00:21.314 +05:30] [INF] [RRLAPTOP] [8] HTTP POST /orders responded 201 in 387.7711 ms
+[2026-02-19 04:00:21.625 +05:30] [ERR] [RRLAPTOP] [14] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: Insufficient stock for ProductId 488e5365-fd3f-4995-81f2-8c9f4fdf3493.
+   at OrderService.Application.Orders.Commands.CreateOrderHandler.Handle(CreateOrderCommand request, CancellationToken ct) in C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\OrderService\OrderService.Application\Orders\Commands\CreateOrder.cs:line 62
+   at OrderService.Application.Common.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\OrderService\OrderService.Application\Common\ValidationBehavior.cs:line 27
+   at Program.<>c.<<<Main>$>b__0_16>d.MoveNext() in C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\OrderService\OrderService.Api\Program.cs:line 472
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.ExecuteTaskResult[T](Task`1 task, HttpContext httpContext)
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.<>c__DisplayClass102_2.<<HandleRequestBodyAndCompileRequestDelegateForJson>b__2>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[2026-02-19 04:00:21.689 +05:30] [INF] [RRLAPTOP] [14] HTTP POST /orders responded 409 in 307.6170 ms
+[2026-02-19 04:00:21.925 +05:30] [INF] [RRLAPTOP] [17] HTTP GET /orders responded 200 in 152.6666 ms
+[2026-02-19 04:00:22.067 +05:30] [INF] [RRLAPTOP] [17] HTTP GET /orders/32849244-d8ab-405f-8b26-9a9a12219432 responded 200 in 43.3162 ms
+[2026-02-19 04:00:22.200 +05:30] [INF] [RRLAPTOP] [17] HTTP GET /orders responded 200 in 49.5669 ms
+[2026-02-19 04:00:22.311 +05:30] [INF] [RRLAPTOP] [17] HTTP PATCH /orders/32849244-d8ab-405f-8b26-9a9a12219432/status responded 200 in 34.5543 ms
+[2026-02-19 04:00:22.406 +05:30] [INF] [RRLAPTOP] [17] HTTP PATCH /orders/32849244-d8ab-405f-8b26-9a9a12219432/status responded 403 in 5.3740 ms
+[2026-02-19 04:00:22.536 +05:30] [INF] [RRLAPTOP] [17] HTTP GET /orders responded 200 in 42.5494 ms
+[2026-02-19 04:00:22.908 +05:30] [INF] [RRLAPTOP] [8] HTTP GET /orders responded 200 in 8.8392 ms
+[2026-02-19 04:00:23.026 +05:30] [INF] [RRLAPTOP] [8] HTTP POST /orders responded 201 in 31.6156 ms
+[2026-02-19 17:36:27.465 +05:30] [INF] [RRLAPTOP] [8] OrderService seed: loaded 9 product ids from Inventory on attempt 1/5.
+[2026-02-19 17:49:06.077 +05:30] [INF] [RRLAPTOP] [9] OrderService seed: loaded 9 product ids from Inventory on attempt 1/5.
+[2026-02-19 17:57:53.913 +05:30] [INF] [RRLAPTOP] [7] HTTP GET /health responded 200 in 3092.6129 ms
+[2026-02-19 17:58:22.292 +05:30] [INF] [RRLAPTOP] [15] HTTP POST /orders responded 401 in 156.7622 ms
+[2026-02-19 17:58:22.418 +05:30] [INF] [RRLAPTOP] [15] HTTP POST /orders responded 401 in 6.1606 ms
+[2026-02-19 17:58:22.502 +05:30] [INF] [RRLAPTOP] [15] HTTP GET /orders responded 401 in 4.2015 ms
+[2026-02-19 17:58:22.588 +05:30] [INF] [RRLAPTOP] [15] HTTP GET /orders/ responded 401 in 0.4218 ms
+[2026-02-19 17:58:22.684 +05:30] [INF] [RRLAPTOP] [15] HTTP GET /orders responded 401 in 0.8209 ms
+[2026-02-19 17:58:22.779 +05:30] [INF] [RRLAPTOP] [15] HTTP PATCH /orders//status responded 404 in 4.1222 ms
+[2026-02-19 17:58:22.851 +05:30] [INF] [RRLAPTOP] [15] HTTP PATCH /orders//status responded 404 in 0.2744 ms
+[2026-02-19 17:58:22.929 +05:30] [INF] [RRLAPTOP] [18] HTTP GET /orders responded 401 in 0.9391 ms
+[2026-02-19 17:58:40.851 +05:30] [INF] [RRLAPTOP] [19] HTTP POST /auth/register responded 201 in 437.1620 ms
+[2026-02-19 17:58:41.575 +05:30] [INF] [RRLAPTOP] [18] HTTP POST /auth/token responded 200 in 600.5378 ms
+[2026-02-19 17:58:41.708 +05:30] [INF] [RRLAPTOP] [18] HTTP POST /auth/register responded 201 in 40.1794 ms
+[2026-02-19 17:58:41.825 +05:30] [INF] [RRLAPTOP] [17] HTTP POST /auth/token responded 200 in 31.6841 ms
+[2026-02-19 17:59:02.276 +05:30] [INF] [RRLAPTOP] [16] HTTP POST /orders responded 201 in 582.5496 ms
+[2026-02-19 17:59:02.714 +05:30] [ERR] [RRLAPTOP] [16] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: Insufficient stock for ProductId dca4bd6b-8f6e-4c2a-8e1e-73d168a19692.
+   at OrderService.Application.Orders.Commands.CreateOrderHandler.Handle(CreateOrderCommand request, CancellationToken ct) in C:\Users\ramdo\source\repos\WarehouseSystem\src\OrderService\OrderService.Application\Orders\Commands\CreateOrder.cs:line 62
+   at OrderService.Application.Common.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\ramdo\source\repos\WarehouseSystem\src\OrderService\OrderService.Application\Common\ValidationBehavior.cs:line 27
+   at Program.<>c.<<<Main>$>b__0_16>d.MoveNext() in C:\Users\ramdo\source\repos\WarehouseSystem\src\OrderService\OrderService.Api\Program.cs:line 450
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.ExecuteTaskResult[T](Task`1 task, HttpContext httpContext)
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.<>c__DisplayClass102_2.<<HandleRequestBodyAndCompileRequestDelegateForJson>b__2>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[2026-02-19 17:59:02.799 +05:30] [INF] [RRLAPTOP] [16] HTTP POST /orders responded 409 in 397.8121 ms
+[2026-02-19 17:59:03.042 +05:30] [INF] [RRLAPTOP] [19] HTTP GET /orders responded 200 in 188.3205 ms
+[2026-02-19 17:59:03.204 +05:30] [INF] [RRLAPTOP] [14] HTTP GET /orders/809d4502-1d7e-4d3c-a398-b22bec816db7 responded 200 in 61.6019 ms
+[2026-02-19 17:59:03.324 +05:30] [INF] [RRLAPTOP] [14] HTTP GET /orders responded 200 in 55.4105 ms
+[2026-02-19 17:59:03.438 +05:30] [INF] [RRLAPTOP] [14] HTTP PATCH /orders/809d4502-1d7e-4d3c-a398-b22bec816db7/status responded 200 in 41.0006 ms
+[2026-02-19 17:59:03.523 +05:30] [INF] [RRLAPTOP] [16] HTTP PATCH /orders/809d4502-1d7e-4d3c-a398-b22bec816db7/status responded 403 in 4.9504 ms
+[2026-02-19 17:59:03.660 +05:30] [INF] [RRLAPTOP] [14] HTTP GET /orders responded 200 in 63.9605 ms
+[2026-02-19 18:22:48.864 +05:30] [INF] [RRLAPTOP] [7] OrderService seed: loaded 9 product ids from Inventory on attempt 1/5.
+[2026-02-19 18:23:31.649 +05:30] [INF] [RRLAPTOP] [16] HTTP GET /health responded 200 in 2603.3627 ms
+[2026-02-19 18:23:59.117 +05:30] [INF] [RRLAPTOP] [16] HTTP POST /orders responded 201 in 846.4495 ms
+[2026-02-19 18:23:59.471 +05:30] [ERR] [RRLAPTOP] [16] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: Insufficient stock for ProductId a7eb4a60-0ac7-4440-9401-f7a68dac83a1.
+   at OrderService.Application.Orders.Commands.CreateOrderHandler.Handle(CreateOrderCommand request, CancellationToken ct) in C:\Users\ramdo\source\repos\WarehouseSystem\src\OrderService\OrderService.Application\Orders\Commands\CreateOrder.cs:line 62
+   at OrderService.Application.Common.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\ramdo\source\repos\WarehouseSystem\src\OrderService\OrderService.Application\Common\ValidationBehavior.cs:line 27
+   at Program.<>c.<<<Main>$>b__0_16>d.MoveNext() in C:\Users\ramdo\source\repos\WarehouseSystem\src\OrderService\OrderService.Api\Program.cs:line 450
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.ExecuteTaskResult[T](Task`1 task, HttpContext httpContext)
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.<>c__DisplayClass102_2.<<HandleRequestBodyAndCompileRequestDelegateForJson>b__2>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[2026-02-19 18:23:59.537 +05:30] [INF] [RRLAPTOP] [16] HTTP POST /orders responded 409 in 347.0709 ms
+[2026-02-19 18:23:59.908 +05:30] [INF] [RRLAPTOP] [23] HTTP GET /orders responded 200 in 283.1658 ms
+[2026-02-19 18:24:00.051 +05:30] [INF] [RRLAPTOP] [20] HTTP GET /orders/a6d192a4-d18e-4527-85d3-fd89972e68b0 responded 200 in 51.6534 ms
+[2026-02-19 18:24:00.195 +05:30] [INF] [RRLAPTOP] [20] HTTP GET /orders responded 200 in 54.1503 ms
+[2026-02-19 18:24:00.313 +05:30] [INF] [RRLAPTOP] [16] HTTP PATCH /orders/a6d192a4-d18e-4527-85d3-fd89972e68b0/status responded 200 in 45.1494 ms
+[2026-02-19 18:24:00.412 +05:30] [INF] [RRLAPTOP] [20] HTTP PATCH /orders/a6d192a4-d18e-4527-85d3-fd89972e68b0/status responded 403 in 8.0175 ms
+[2026-02-19 18:24:00.572 +05:30] [INF] [RRLAPTOP] [23] HTTP GET /orders responded 200 in 64.7239 ms

@@ -1,0 +1,6 @@
+[2026-02-14 13:15:35.638 +05:30] [INF] [] [] Loading proxy data from config.
+[2026-02-14 13:15:36.726 +05:30] [INF] [] [] Now listening on: http://localhost:5000
+[2026-02-14 13:15:36.730 +05:30] [INF] [] [] Now listening on: https://localhost:5005
+[2026-02-14 13:15:36.913 +05:30] [INF] [] [] Application started. Press Ctrl+C to shut down.
+[2026-02-14 13:15:36.915 +05:30] [INF] [] [] Hosting environment: Development
+[2026-02-14 13:15:36.917 +05:30] [INF] [] [] Content root path: C:\Users\ramdo\source\repos\WarehouseSystem\WarehouseSystem_Enterprise_WithGateway_Docker_Serilog\src\ApiGateway
